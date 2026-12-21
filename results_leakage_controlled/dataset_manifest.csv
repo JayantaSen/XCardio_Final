@@ -1,0 +1,6 @@
+dataset,source_file,rows_loaded,rows_excluded_missing_target,rows_with_valid_target,negative,positive,exact_duplicate_full_rows,duplicate_predictor_rows,ca_missing_count_before_exclusion,ca_missing_fraction_before_exclusion,excluded_predictors,excluded_identifier_columns,task
+framingham,/content/Framingham_dataset.csv,4238,0,4238,3594,644,0,0,,,,,10-year CHD risk prediction (TenYearCHD endpoint)
+cleveland,/content/processed.cleveland.data,303,0,303,164,139,0,0,4.0,0.013201320132013201,ca,,current heart-disease status classification (UCI angiographic diagnosis)
+hungarian,/content/processed.hungarian.data,294,0,294,188,106,1,1,291.0,0.9897959183673469,ca,,current heart-disease status classification (UCI angiographic diagnosis)
+switzerland,/content/processed.switzerland.data,123,0,123,8,115,0,0,118.0,0.959349593495935,ca,,current heart-disease status classification (UCI angiographic diagnosis)
+long_beach,/content/processed.va.data,200,0,200,51,149,1,1,198.0,0.99,ca,,current heart-disease status classification (UCI angiographic diagnosis)

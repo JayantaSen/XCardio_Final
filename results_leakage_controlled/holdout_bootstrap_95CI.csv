@@ -1,0 +1,2001 @@
+dataset,model,sampling_strategy,feature_selection,imputation_strategy,metric,bootstrap_ci95_low,bootstrap_ci95_high,n_bootstrap_valid
+framingham,ExtraTrees,RO+TL,correlation,median,accuracy,0.8197228773584906,0.868691037735849,50
+framingham,ExtraTrees,RO+TL,correlation,median,precision,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,median,specificity,0.9891523361071167,0.9986309120030149,50
+framingham,ExtraTrees,RO+TL,correlation,median,f1,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,median,mcc,-0.04116405071008311,-0.013785049498813208,50
+framingham,ExtraTrees,RO+TL,correlation,median,roc_auc,0.6157260938986808,0.6834331148411943,50
+framingham,ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.18118537547365443,0.25674124051065644,50
+framingham,ExtraTrees,RO+TL,correlation,median,brier_score,0.1134371108490566,0.14697253144654088,50
+framingham,ExtraTrees,RO+TL,correlation,median,rmse_probability,0.33680021395727117,0.3833688645452656,50
+framingham,CatBoost,RO+TL,correlation,median,accuracy,0.6011792452830189,0.6751768867924528,50
+framingham,CatBoost,RO+TL,correlation,median,precision,0.1905697601010101,0.27303541945121473,50
+framingham,CatBoost,RO+TL,correlation,median,recall_sensitivity,0.50953118089341,0.7043138614669169,50
+framingham,CatBoost,RO+TL,correlation,median,specificity,0.604288520849629,0.6826572696807572,50
+framingham,CatBoost,RO+TL,correlation,median,f1,0.28152228075170843,0.375351600906254,50
+framingham,CatBoost,RO+TL,correlation,median,mcc,0.11847606894335515,0.2559134239233137,50
+framingham,CatBoost,RO+TL,correlation,median,roc_auc,0.6296899013154413,0.729783112202882,50
+framingham,CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.20877234982248044,0.3138652812599917,50
+framingham,CatBoost,RO+TL,correlation,median,brier_score,0.20165463908827236,0.22210962967762207,50
+framingham,CatBoost,RO+TL,correlation,median,rmse_probability,0.4490581906263389,0.4712847664243287,50
+framingham,LightGBM,RO+TL,correlation,median,accuracy,0.6170106132075471,0.6738502358490566,50
+framingham,LightGBM,RO+TL,correlation,median,precision,0.1908376046607876,0.27660826594788857,50
+framingham,LightGBM,RO+TL,correlation,median,recall_sensitivity,0.48865493400377125,0.6191114773748876,50
+framingham,LightGBM,RO+TL,correlation,median,specificity,0.6323997233748271,0.6924942679331805,50
+framingham,LightGBM,RO+TL,correlation,median,f1,0.28073764902430987,0.37945535588513474,50
+framingham,LightGBM,RO+TL,correlation,median,mcc,0.1165936219478495,0.2255683243430653,50
+framingham,LightGBM,RO+TL,correlation,median,roc_auc,0.6450714809233449,0.7164813878824283,50
+framingham,LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.23990774830589298,0.3975319413362254,50
+framingham,LightGBM,RO+TL,correlation,median,brier_score,0.19773288892061358,0.21600653872100423,50
+framingham,LightGBM,RO+TL,correlation,median,rmse_probability,0.44467164853338237,0.46476481013412957,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,accuracy,0.8218160377358491,0.8645047169811321,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,precision,0.16666666666666666,0.7419642857142856,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,recall_sensitivity,0.0073236009732360096,0.05290170791216452,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,specificity,0.9862091603574108,0.9982865168539325,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,f1,0.014053446553446553,0.09764896209765526,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,mcc,0.001612912480398861,0.15168258828815565,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,roc_auc,0.6343527489120101,0.7152403738773687,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,pr_auc_average_precision,0.20978172880626852,0.31889895596235013,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,brier_score,0.1127787532836032,0.1400862478975077,50
+framingham,Stacking (XGB meta),RO+TL,correlation,median,rmse_probability,0.33582019738615776,0.3742769508237923,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,accuracy,0.8221992924528302,0.8731426886792453,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,precision,0.11423611111111111,0.7387499999999999,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,recall_sensitivity,0.00721555897887324,0.05325431900361591,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,specificity,0.9886829190440091,0.9972343869002285,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,f1,0.01357372419166342,0.09813258863525982,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,mcc,-0.013703407748444075,0.17791066878619094,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,roc_auc,0.6392650791167597,0.7241458303598352,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,pr_auc_average_precision,0.20477478515709313,0.31364760899791533,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,brier_score,0.1078050015514245,0.13939235890464327,50
+framingham,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,rmse_probability,0.3283332239936796,0.3733527702422067,50
+framingham,Soft voting,RO+TL,correlation,median,accuracy,0.7518573113207547,0.8173349056603774,50
+framingham,Soft voting,RO+TL,correlation,median,precision,0.20918831168831167,0.360546603962686,50
+framingham,Soft voting,RO+TL,correlation,median,recall_sensitivity,0.1797531512605042,0.3263201871657754,50
+framingham,Soft voting,RO+TL,correlation,median,specificity,0.8459580832563866,0.9088533343635048,50
+framingham,Soft voting,RO+TL,correlation,median,f1,0.19770935960591135,0.3330565805658056,50
+framingham,Soft voting,RO+TL,correlation,median,mcc,0.06088839323896138,0.21827936872754705,50
+framingham,Soft voting,RO+TL,correlation,median,roc_auc,0.6382398027538605,0.7410044003404037,50
+framingham,Soft voting,RO+TL,correlation,median,pr_auc_average_precision,0.22517660367093084,0.33607054088964405,50
+framingham,Soft voting,RO+TL,correlation,median,brier_score,0.14826760098911615,0.1703105654402754,50
+framingham,Soft voting,RO+TL,correlation,median,rmse_probability,0.3850545708467252,0.41268203351924343,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,accuracy,0.8203714622641509,0.8653007075471698,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,precision,0.18176470588235297,0.7634920634920634,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.01500227868292127,0.06616334033613444,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,specificity,0.9815805288461538,0.9972730245944532,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,f1,0.02877697841726619,0.11876499760038392,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,mcc,0.014765079662720827,0.2026308122057825,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,roc_auc,0.6428358621636248,0.7211359465404774,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.23417161964320163,0.3393918422570534,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,brier_score,0.10971759756438189,0.14040724280753406,50
+framingham,Drop-one: ExtraTrees,RO+TL,correlation,median,rmse_probability,0.33123632250289653,0.37470745715994647,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,accuracy,0.8229952830188679,0.8759139150943396,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,precision,0.05625000000000002,1.0,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,recall_sensitivity,0.0014705882352941183,0.046358543417366935,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,specificity,0.993205857679542,1.0,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,f1,0.0028846153846153856,0.08859970674486803,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,mcc,-0.013789649248227185,0.18791814889017244,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,roc_auc,0.6057393708700872,0.6949523160734343,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.18573322463953965,0.2976377842348641,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,brier_score,0.10810706737784526,0.1423617135912678,50
+framingham,Drop-one: CatBoost,RO+TL,correlation,median,rmse_probability,0.328792899364365,0.3773067941109177,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,accuracy,0.8292747641509434,0.8710495283018868,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,precision,0.21428571428571427,0.6363636363636364,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,recall_sensitivity,0.014969853574504737,0.06623501199040767,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,specificity,0.9839416002744635,0.9969233549704285,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,f1,0.028344988344988345,0.11732354996505939,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,mcc,0.023216103999767354,0.15505813993916595,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,roc_auc,0.6281550683609152,0.716713910484866,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.20368152819686786,0.28578882187475035,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,brier_score,0.10667652758187092,0.13882439693766024,50
+framingham,Drop-one: LightGBM,RO+TL,correlation,median,rmse_probability,0.3266043534145959,0.37258999673870863,50
+framingham,XGBoost,RO+TL,correlation,median,accuracy,0.6054834905660378,0.6658608490566038,50
+framingham,XGBoost,RO+TL,correlation,median,precision,0.18672145162529777,0.2757098974458204,50
+framingham,XGBoost,RO+TL,correlation,median,recall_sensitivity,0.514880875516529,0.6676987117160914,50
+framingham,XGBoost,RO+TL,correlation,median,specificity,0.6119918037967624,0.6711614215644025,50
+framingham,XGBoost,RO+TL,correlation,median,f1,0.2733542057071469,0.37892769127366416,50
+framingham,XGBoost,RO+TL,correlation,median,mcc,0.10664986454860434,0.24404530743224626,50
+framingham,XGBoost,RO+TL,correlation,median,roc_auc,0.6266994320061431,0.7157454008218522,50
+framingham,XGBoost,RO+TL,correlation,median,pr_auc_average_precision,0.21963477146014496,0.3356398886116263,50
+framingham,XGBoost,RO+TL,correlation,median,brier_score,0.205091356826055,0.22241021333022243,50
+framingham,XGBoost,RO+TL,correlation,median,rmse_probability,0.45287009326719513,0.47160357120661006,50
+framingham,LogisticRegression,RO+TL,correlation,median,accuracy,0.6219929245283019,0.6805424528301887,50
+framingham,LogisticRegression,RO+TL,correlation,median,precision,0.19694587443300454,0.2801143949508435,50
+framingham,LogisticRegression,RO+TL,correlation,median,recall_sensitivity,0.5701276463262765,0.7148941532258064,50
+framingham,LogisticRegression,RO+TL,correlation,median,specificity,0.6274264635431638,0.6862015880732458,50
+framingham,LogisticRegression,RO+TL,correlation,median,f1,0.28985539174430924,0.3914913870386258,50
+framingham,LogisticRegression,RO+TL,correlation,median,mcc,0.15563347912163167,0.267497696388438,50
+framingham,LogisticRegression,RO+TL,correlation,median,roc_auc,0.6316312811533958,0.7398904604411256,50
+framingham,LogisticRegression,RO+TL,correlation,median,pr_auc_average_precision,0.20443186041675937,0.3235223753173177,50
+framingham,LogisticRegression,RO+TL,correlation,median,brier_score,0.2069100138973679,0.2311965334762712,50
+framingham,LogisticRegression,RO+TL,correlation,median,rmse_probability,0.45487330510608265,0.48082900238205273,50
+framingham,SVM,RO+TL,correlation,median,accuracy,0.6130896226415095,0.6698113207547169,50
+framingham,SVM,RO+TL,correlation,median,precision,0.19982170934411503,0.2799532085561497,50
+framingham,SVM,RO+TL,correlation,median,recall_sensitivity,0.5366582677165354,0.6947695325269696,50
+framingham,SVM,RO+TL,correlation,median,specificity,0.6155931293612453,0.6781033169905439,50
+framingham,SVM,RO+TL,correlation,median,f1,0.2973989425208937,0.3885752746631408,50
+framingham,SVM,RO+TL,correlation,median,mcc,0.12441160686206147,0.23650727536004096,50
+framingham,SVM,RO+TL,correlation,median,roc_auc,0.6366792094963587,0.7253064662944864,50
+framingham,SVM,RO+TL,correlation,median,pr_auc_average_precision,0.2246581094372736,0.3461272865544096,50
+framingham,SVM,RO+TL,correlation,median,brier_score,0.2067563583482446,0.23015694099272646,50
+framingham,SVM,RO+TL,correlation,median,rmse_probability,0.4547045950818223,0.4797466383368079,50
+framingham,ExtraTrees,none,correlation,median,accuracy,0.817747641509434,0.8647700471698113,50
+framingham,ExtraTrees,none,correlation,median,precision,0.0,0.42857142857142855,50
+framingham,ExtraTrees,none,correlation,median,recall_sensitivity,0.0,0.0250256200040992,50
+framingham,ExtraTrees,none,correlation,median,specificity,0.9859397469934733,0.9969550039512726,50
+framingham,ExtraTrees,none,correlation,median,f1,0.0,0.04697938877043354,50
+framingham,ExtraTrees,none,correlation,median,mcc,-0.0469729068119445,0.0747154484053787,50
+framingham,ExtraTrees,none,correlation,median,roc_auc,0.5908561954071251,0.6837937699771184,50
+framingham,ExtraTrees,none,correlation,median,pr_auc_average_precision,0.17870558767702463,0.2750209217053224,50
+framingham,ExtraTrees,none,correlation,median,brier_score,0.1161573860062893,0.14693447982180294,50
+framingham,ExtraTrees,none,correlation,median,rmse_probability,0.3408185657640043,0.38331640776176223,50
+framingham,CatBoost,none,correlation,median,accuracy,0.8170990566037736,0.8701356132075472,50
+framingham,CatBoost,none,correlation,median,precision,0.0,0.0,50
+framingham,CatBoost,none,correlation,median,recall_sensitivity,0.0,0.0,50
+framingham,CatBoost,none,correlation,median,specificity,0.9956903905447071,1.0,50
+framingham,CatBoost,none,correlation,median,f1,0.0,0.0,50
+framingham,CatBoost,none,correlation,median,mcc,-0.027830909095888607,0.0,50
+framingham,CatBoost,none,correlation,median,roc_auc,0.646195000626462,0.7280759794405909,50
+framingham,CatBoost,none,correlation,median,pr_auc_average_precision,0.2267999675654204,0.334035494249193,50
+framingham,CatBoost,none,correlation,median,brier_score,0.10744614249807777,0.14143049360008317,50
+framingham,CatBoost,none,correlation,median,rmse_probability,0.32778742810742534,0.37607245743215484,50
+framingham,LightGBM,none,correlation,median,accuracy,0.8203714622641509,0.8675117924528302,50
+framingham,LightGBM,none,correlation,median,precision,0.0,0.6572916666666666,50
+framingham,LightGBM,none,correlation,median,recall_sensitivity,0.0,0.05378210920356266,50
+framingham,LightGBM,none,correlation,median,specificity,0.9862910232520609,0.9986265550352396,50
+framingham,LightGBM,none,correlation,median,f1,0.0,0.0968629961587708,50
+framingham,LightGBM,none,correlation,median,mcc,-0.029059378621373005,0.142953450660949,50
+framingham,LightGBM,none,correlation,median,roc_auc,0.6302574975720728,0.7130432161319437,50
+framingham,LightGBM,none,correlation,median,pr_auc_average_precision,0.22847704945503167,0.3244916081524057,50
+framingham,LightGBM,none,correlation,median,brier_score,0.10694784878057179,0.13756386584296687,50
+framingham,LightGBM,none,correlation,median,rmse_probability,0.327028780566677,0.37089348703244407,50
+framingham,Stacking (XGB meta),none,correlation,median,accuracy,0.824557783018868,0.8702830188679245,50
+framingham,Stacking (XGB meta),none,correlation,median,precision,0.17416666666666666,0.8330357142857141,50
+framingham,Stacking (XGB meta),none,correlation,median,recall_sensitivity,0.007540740740740741,0.07231854114265181,50
+framingham,Stacking (XGB meta),none,correlation,median,specificity,0.9878194252077562,0.9986229070730814,50
+framingham,Stacking (XGB meta),none,correlation,median,f1,0.014506543075245366,0.13146934247680514,50
+framingham,Stacking (XGB meta),none,correlation,median,mcc,0.005486940383300103,0.19521911481929924,50
+framingham,Stacking (XGB meta),none,correlation,median,roc_auc,0.6212613663891549,0.725493802065351,50
+framingham,Stacking (XGB meta),none,correlation,median,pr_auc_average_precision,0.21059896840950976,0.3159295268527502,50
+framingham,Stacking (XGB meta),none,correlation,median,brier_score,0.10739262873272326,0.14009618150160597,50
+framingham,Stacking (XGB meta),none,correlation,median,rmse_probability,0.3277046506619246,0.3742940854160629,50
+framingham,ExtraTrees,RO,correlation,median,accuracy,0.8254716981132075,0.8672464622641509,50
+framingham,ExtraTrees,RO,correlation,median,precision,0.0,0.4839285714285713,50
+framingham,ExtraTrees,RO,correlation,median,recall_sensitivity,0.0,0.021492946708463943,50
+framingham,ExtraTrees,RO,correlation,median,specificity,0.9848592530111029,0.9982795730398469,50
+framingham,ExtraTrees,RO,correlation,median,f1,0.0,0.040123528053567295,50
+framingham,ExtraTrees,RO,correlation,median,mcc,-0.041561314914201106,0.0480746978884587,50
+framingham,ExtraTrees,RO,correlation,median,roc_auc,0.6040564900983908,0.669513955041544,50
+framingham,ExtraTrees,RO,correlation,median,pr_auc_average_precision,0.17453352887367357,0.24058636037954365,50
+framingham,ExtraTrees,RO,correlation,median,brier_score,0.11457401729559748,0.14319080974842766,50
+framingham,ExtraTrees,RO,correlation,median,rmse_probability,0.3384875102767906,0.3784041063071052,50
+framingham,CatBoost,RO,correlation,median,accuracy,0.6098172169811321,0.682252358490566,50
+framingham,CatBoost,RO,correlation,median,precision,0.1962640005301976,0.2818982517855239,50
+framingham,CatBoost,RO,correlation,median,recall_sensitivity,0.5210759336357422,0.686790450928382,50
+framingham,CatBoost,RO,correlation,median,specificity,0.6157859660092082,0.6912706895761216,50
+framingham,CatBoost,RO,correlation,median,f1,0.28875796741340193,0.39799734962070693,50
+framingham,CatBoost,RO,correlation,median,mcc,0.12204187979949677,0.2530868749702207,50
+framingham,CatBoost,RO,correlation,median,roc_auc,0.6258244711567317,0.7147713250904555,50
+framingham,CatBoost,RO,correlation,median,pr_auc_average_precision,0.2095450394037439,0.3460493791969008,50
+framingham,CatBoost,RO,correlation,median,brier_score,0.20111732432080937,0.22542043899294834,50
+framingham,CatBoost,RO,correlation,median,rmse_probability,0.4484610426661415,0.4747841534130746,50
+framingham,LightGBM,RO,correlation,median,accuracy,0.616627358490566,0.6708431603773585,50
+framingham,LightGBM,RO,correlation,median,precision,0.18099688943009054,0.26948602794411175,50
+framingham,LightGBM,RO,correlation,median,recall_sensitivity,0.4550224887556222,0.6286036863939505,50
+framingham,LightGBM,RO,correlation,median,specificity,0.6310531906522937,0.6848172964351099,50
+framingham,LightGBM,RO,correlation,median,f1,0.2577561880435444,0.37956950126765326,50
+framingham,LightGBM,RO,correlation,median,mcc,0.09292826935575456,0.2276241190175626,50
+framingham,LightGBM,RO,correlation,median,roc_auc,0.6338652464710766,0.728566265597826,50
+framingham,LightGBM,RO,correlation,median,pr_auc_average_precision,0.24440454764957217,0.3736123337017706,50
+framingham,LightGBM,RO,correlation,median,brier_score,0.19942710423098967,0.21473424220135653,50
+framingham,LightGBM,RO,correlation,median,rmse_probability,0.4465723220941117,0.4633942618549868,50
+framingham,Stacking (XGB meta),RO,correlation,median,accuracy,0.8186615566037736,0.8668632075471698,50
+framingham,Stacking (XGB meta),RO,correlation,median,precision,0.16666666666666666,0.8094696969696968,50
+framingham,Stacking (XGB meta),RO,correlation,median,recall_sensitivity,0.00713685095648518,0.06073807184190413,50
+framingham,Stacking (XGB meta),RO,correlation,median,specificity,0.9863689322696848,0.9986217738124057,50
+framingham,Stacking (XGB meta),RO,correlation,median,f1,0.01385384842810683,0.11024269847799259,50
+framingham,Stacking (XGB meta),RO,correlation,median,mcc,-0.0003856934938926801,0.1784431262078321,50
+framingham,Stacking (XGB meta),RO,correlation,median,roc_auc,0.6291073192145076,0.7094728352886024,50
+framingham,Stacking (XGB meta),RO,correlation,median,pr_auc_average_precision,0.20649488239640823,0.32696559745153114,50
+framingham,Stacking (XGB meta),RO,correlation,median,brier_score,0.10832563716480123,0.14280717956173722,50
+framingham,Stacking (XGB meta),RO,correlation,median,rmse_probability,0.32911853825130477,0.3778978154140261,50
+framingham,ExtraTrees,TL,correlation,median,accuracy,0.8189268867924528,0.8605837264150943,50
+framingham,ExtraTrees,TL,correlation,median,precision,0.0,0.0,50
+framingham,ExtraTrees,TL,correlation,median,recall_sensitivity,0.0,0.0,50
+framingham,ExtraTrees,TL,correlation,median,specificity,0.9853360320421419,0.9982622225592296,50
+framingham,ExtraTrees,TL,correlation,median,f1,0.0,0.0,50
+framingham,ExtraTrees,TL,correlation,median,mcc,-0.047428201432938674,-0.01702844586791588,50
+framingham,ExtraTrees,TL,correlation,median,roc_auc,0.6028259397119785,0.6972193931027062,50
+framingham,ExtraTrees,TL,correlation,median,pr_auc_average_precision,0.18502852275563147,0.27529229999354715,50
+framingham,ExtraTrees,TL,correlation,median,brier_score,0.11721627096436059,0.14712673349056604,50
+framingham,ExtraTrees,TL,correlation,median,rmse_probability,0.3423685956066094,0.383571022184336,50
+framingham,CatBoost,TL,correlation,median,accuracy,0.8231132075471698,0.8676591981132076,50
+framingham,CatBoost,TL,correlation,median,precision,0.0,0.0,50
+framingham,CatBoost,TL,correlation,median,recall_sensitivity,0.0,0.0,50
+framingham,CatBoost,TL,correlation,median,specificity,0.9958113707019471,1.0,50
+framingham,CatBoost,TL,correlation,median,f1,0.0,0.0,50
+framingham,CatBoost,TL,correlation,median,mcc,-0.02555781704999614,0.0,50
+framingham,CatBoost,TL,correlation,median,roc_auc,0.640415150210195,0.7201641860236051,50
+framingham,CatBoost,TL,correlation,median,pr_auc_average_precision,0.2184151577680866,0.33653987841087935,50
+framingham,CatBoost,TL,correlation,median,brier_score,0.10507160569654223,0.14103586507138413,50
+framingham,CatBoost,TL,correlation,median,rmse_probability,0.3241331547034313,0.37554729897957634,50
+framingham,LightGBM,TL,correlation,median,accuracy,0.8194575471698113,0.871314858490566,50
+framingham,LightGBM,TL,correlation,median,precision,0.0,0.6516666666666665,50
+framingham,LightGBM,TL,correlation,median,recall_sensitivity,0.0,0.03985826771653543,50
+framingham,LightGBM,TL,correlation,median,specificity,0.9846844600013173,0.998282342259675,50
+framingham,LightGBM,TL,correlation,median,f1,0.0,0.07275639342540566,50
+framingham,LightGBM,TL,correlation,median,mcc,-0.0351332834395085,0.12160148605876109,50
+framingham,LightGBM,TL,correlation,median,roc_auc,0.6175529194043053,0.7147843807928774,50
+framingham,LightGBM,TL,correlation,median,pr_auc_average_precision,0.20792777155812156,0.31535579456607316,50
+framingham,LightGBM,TL,correlation,median,brier_score,0.10872121361173877,0.14571528896947053,50
+framingham,LightGBM,TL,correlation,median,rmse_probability,0.32972838370568514,0.38172655489007895,50
+framingham,Stacking (XGB meta),TL,correlation,median,accuracy,0.8152712264150943,0.860318396226415,50
+framingham,Stacking (XGB meta),TL,correlation,median,precision,0.0,0.46931818181818163,50
+framingham,Stacking (XGB meta),TL,correlation,median,recall_sensitivity,0.0,0.030884268962782527,50
+framingham,Stacking (XGB meta),TL,correlation,median,specificity,0.976681129224288,0.9965982561243252,50
+framingham,Stacking (XGB meta),TL,correlation,median,f1,0.0,0.05628571428571428,50
+framingham,Stacking (XGB meta),TL,correlation,median,mcc,-0.05378291765993609,0.06361461090667457,50
+framingham,Stacking (XGB meta),TL,correlation,median,roc_auc,0.6186118807130799,0.708689015832894,50
+framingham,Stacking (XGB meta),TL,correlation,median,pr_auc_average_precision,0.1950713322582731,0.3109259759223851,50
+framingham,Stacking (XGB meta),TL,correlation,median,brier_score,0.11026754676500342,0.13877382788087547,50
+framingham,Stacking (XGB meta),TL,correlation,median,rmse_probability,0.33205723786673524,0.37252262372012424,50
+framingham,ExtraTrees,RO+TL,none,median,accuracy,0.8180129716981133,0.8558667452830189,50
+framingham,ExtraTrees,RO+TL,none,median,precision,0.0,0.5,50
+framingham,ExtraTrees,RO+TL,none,median,recall_sensitivity,0.0,0.032877899226872835,50
+framingham,ExtraTrees,RO+TL,none,median,specificity,0.9821328671328671,0.9944647501500484,50
+framingham,ExtraTrees,RO+TL,none,median,f1,0.0,0.06020499108734403,50
+framingham,ExtraTrees,RO+TL,none,median,mcc,-0.048303799919415025,0.08683315169722622,50
+framingham,ExtraTrees,RO+TL,none,median,roc_auc,0.612692307255458,0.6875036286665348,50
+framingham,ExtraTrees,RO+TL,none,median,pr_auc_average_precision,0.18394984155055505,0.24430631866988584,50
+framingham,ExtraTrees,RO+TL,none,median,brier_score,0.11917265854297693,0.14784618317610063,50
+framingham,ExtraTrees,RO+TL,none,median,rmse_probability,0.34521149271631346,0.3845056396958612,50
+framingham,CatBoost,RO+TL,none,median,accuracy,0.6158313679245283,0.6708431603773585,50
+framingham,CatBoost,RO+TL,none,median,precision,0.19384615384615383,0.27072305695602256,50
+framingham,CatBoost,RO+TL,none,median,recall_sensitivity,0.5273765756302521,0.6741731047802993,50
+framingham,CatBoost,RO+TL,none,median,specificity,0.6206944444444444,0.6840619933191382,50
+framingham,CatBoost,RO+TL,none,median,f1,0.28379052555881823,0.376828403158881,50
+framingham,CatBoost,RO+TL,none,median,mcc,0.11765943243769823,0.23184064192737394,50
+framingham,CatBoost,RO+TL,none,median,roc_auc,0.6221513318675901,0.7151290580786207,50
+framingham,CatBoost,RO+TL,none,median,pr_auc_average_precision,0.20722172655965582,0.31936806181070737,50
+framingham,CatBoost,RO+TL,none,median,brier_score,0.2037664785195204,0.22336481748360648,50
+framingham,CatBoost,RO+TL,none,median,rmse_probability,0.45140459594877536,0.4726109418937472,50
+framingham,LightGBM,RO+TL,none,median,accuracy,0.6167452830188679,0.6792452830188679,50
+framingham,LightGBM,RO+TL,none,median,precision,0.17829155151993684,0.26675765707411864,50
+framingham,LightGBM,RO+TL,none,median,recall_sensitivity,0.4792410714285714,0.6396245178399228,50
+framingham,LightGBM,RO+TL,none,median,specificity,0.6273271103757492,0.6922482476360728,50
+framingham,LightGBM,RO+TL,none,median,f1,0.2589476461213766,0.3701892109500805,50
+framingham,LightGBM,RO+TL,none,median,mcc,0.09476630444553753,0.23512684617798463,50
+framingham,LightGBM,RO+TL,none,median,roc_auc,0.6327919067801693,0.7276037012202492,50
+framingham,LightGBM,RO+TL,none,median,pr_auc_average_precision,0.22363898821434633,0.3560711156813214,50
+framingham,LightGBM,RO+TL,none,median,brier_score,0.19902031288491945,0.21678526830943837,50
+framingham,LightGBM,RO+TL,none,median,rmse_probability,0.4461166929507515,0.465601385678902,50
+framingham,Stacking (XGB meta),RO+TL,none,median,accuracy,0.826002358490566,0.872376179245283,50
+framingham,Stacking (XGB meta),RO+TL,none,median,precision,0.0,1.0,50
+framingham,Stacking (XGB meta),RO+TL,none,median,recall_sensitivity,0.0,0.028178476153295592,50
+framingham,Stacking (XGB meta),RO+TL,none,median,specificity,0.9933841253443526,1.0,50
+framingham,Stacking (XGB meta),RO+TL,none,median,f1,0.0,0.053733997155049784,50
+framingham,Stacking (XGB meta),RO+TL,none,median,mcc,-0.03084023363356911,0.1158385671404118,50
+framingham,Stacking (XGB meta),RO+TL,none,median,roc_auc,0.6257642483399233,0.7214944835752659,50
+framingham,Stacking (XGB meta),RO+TL,none,median,pr_auc_average_precision,0.20049131732840283,0.32681623797282733,50
+framingham,Stacking (XGB meta),RO+TL,none,median,brier_score,0.10727636652734905,0.14007813745663752,50
+framingham,Stacking (XGB meta),RO+TL,none,median,rmse_probability,0.3275299566292489,0.37426724473758083,50
+framingham,ExtraTrees,RO+TL,RFE,median,accuracy,0.8248231132075472,0.8688384433962264,50
+framingham,ExtraTrees,RO+TL,RFE,median,precision,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,RFE,median,recall_sensitivity,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,RFE,median,specificity,0.9958308039573528,1.0,50
+framingham,ExtraTrees,RO+TL,RFE,median,f1,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,RFE,median,mcc,-0.02517115936140487,0.0,50
+framingham,ExtraTrees,RO+TL,RFE,median,roc_auc,0.610496846849242,0.7003859777759418,50
+framingham,ExtraTrees,RO+TL,RFE,median,pr_auc_average_precision,0.19046719683268037,0.2887807998911906,50
+framingham,ExtraTrees,RO+TL,RFE,median,brier_score,0.11103920335429769,0.14085061582809225,50
+framingham,ExtraTrees,RO+TL,RFE,median,rmse_probability,0.3332252231344918,0.37529915999241814,50
+framingham,CatBoost,RO+TL,RFE,median,accuracy,0.6044516509433963,0.6663915094339623,50
+framingham,CatBoost,RO+TL,RFE,median,precision,0.19094917881682588,0.2795407522352767,50
+framingham,CatBoost,RO+TL,RFE,median,recall_sensitivity,0.5436239677357404,0.6743979421579532,50
+framingham,CatBoost,RO+TL,RFE,median,specificity,0.6087392120978617,0.6753103280417557,50
+framingham,CatBoost,RO+TL,RFE,median,f1,0.2829574558251801,0.3910569642278569,50
+framingham,CatBoost,RO+TL,RFE,median,mcc,0.12080783277094603,0.23819991325121015,50
+framingham,CatBoost,RO+TL,RFE,median,roc_auc,0.6411904182766075,0.7213729838137766,50
+framingham,CatBoost,RO+TL,RFE,median,pr_auc_average_precision,0.22313933044873713,0.3304771505606088,50
+framingham,CatBoost,RO+TL,RFE,median,brier_score,0.20500397469539522,0.22121815791180152,50
+framingham,CatBoost,RO+TL,RFE,median,rmse_probability,0.4527736458923965,0.47033822552312243,50
+framingham,LightGBM,RO+TL,RFE,median,accuracy,0.6314268867924528,0.6784492924528301,50
+framingham,LightGBM,RO+TL,RFE,median,precision,0.1885440960313572,0.2684105603448276,50
+framingham,LightGBM,RO+TL,RFE,median,recall_sensitivity,0.5151410256410256,0.6659926470588234,50
+framingham,LightGBM,RO+TL,RFE,median,specificity,0.6399505155639844,0.6993040465567859,50
+framingham,LightGBM,RO+TL,RFE,median,f1,0.2801962601473417,0.38365753811405984,50
+framingham,LightGBM,RO+TL,RFE,median,mcc,0.1286743650091138,0.24184038073643818,50
+framingham,LightGBM,RO+TL,RFE,median,roc_auc,0.6409832564456414,0.727753941901803,50
+framingham,LightGBM,RO+TL,RFE,median,pr_auc_average_precision,0.224348358986028,0.37110798369884646,50
+framingham,LightGBM,RO+TL,RFE,median,brier_score,0.19746266138007373,0.2147712474443472,50
+framingham,LightGBM,RO+TL,RFE,median,rmse_probability,0.4443672397531601,0.46343411845060195,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,accuracy,0.8219339622641509,0.8685731132075472,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,precision,0.0,0.7312499999999998,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,recall_sensitivity,0.0,0.03958838203848894,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,specificity,0.9893242275573103,0.9986127852664032,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,f1,0.0,0.07449141767323585,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,mcc,-0.029631787542068674,0.13670851407640253,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,roc_auc,0.6400529846416336,0.7222179072809848,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,pr_auc_average_precision,0.2061128080832559,0.31792149887107274,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,brier_score,0.10735721332025787,0.1400648879174242,50
+framingham,Stacking (XGB meta),RO+TL,RFE,median,rmse_probability,0.3276455829557291,0.3742490091797728,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,accuracy,0.8269162735849057,0.864121462264151,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,precision,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,recall_sensitivity,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,specificity,0.9901501787724948,0.9996930422919509,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,f1,0.0,0.0,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,mcc,-0.040104029856203476,-0.003062229569443658,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,roc_auc,0.596647553245973,0.6843063318844134,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,pr_auc_average_precision,0.17103834295739,0.2499006549849525,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,brier_score,0.11265064072327044,0.14360767950733752,50
+framingham,ExtraTrees,RO+TL,correlation,KNN,rmse_probability,0.3356273978929392,0.3789495857325018,50
+framingham,CatBoost,RO+TL,correlation,KNN,accuracy,0.6075766509433962,0.6648290094339623,50
+framingham,CatBoost,RO+TL,correlation,KNN,precision,0.19477379061119743,0.26180329575924816,50
+framingham,CatBoost,RO+TL,correlation,KNN,recall_sensitivity,0.5386112339672711,0.6753313776618861,50
+framingham,CatBoost,RO+TL,correlation,KNN,specificity,0.6105025410960445,0.6740597543693906,50
+framingham,CatBoost,RO+TL,correlation,KNN,f1,0.28945452147922407,0.3767872723064048,50
+framingham,CatBoost,RO+TL,correlation,KNN,mcc,0.12461500165796634,0.23117008779906245,50
+framingham,CatBoost,RO+TL,correlation,KNN,roc_auc,0.6419308965119215,0.7247620492510141,50
+framingham,CatBoost,RO+TL,correlation,KNN,pr_auc_average_precision,0.23799986506196658,0.32934469190756005,50
+framingham,CatBoost,RO+TL,correlation,KNN,brier_score,0.20343529845829453,0.21986565090028182,50
+framingham,CatBoost,RO+TL,correlation,KNN,rmse_probability,0.45103791691655254,0.46889740741266556,50
+framingham,LightGBM,RO+TL,correlation,KNN,accuracy,0.6175412735849056,0.6750294811320755,50
+framingham,LightGBM,RO+TL,correlation,KNN,precision,0.19764304144638314,0.2672260574681321,50
+framingham,LightGBM,RO+TL,correlation,KNN,recall_sensitivity,0.4671354166666667,0.6261200684882642,50
+framingham,LightGBM,RO+TL,correlation,KNN,specificity,0.6248595505617978,0.687293593643305,50
+framingham,LightGBM,RO+TL,correlation,KNN,f1,0.28240789081145584,0.3721090895428459,50
+framingham,LightGBM,RO+TL,correlation,KNN,mcc,0.09800564641781219,0.2211440505560541,50
+framingham,LightGBM,RO+TL,correlation,KNN,roc_auc,0.6336522932249743,0.7148131896590979,50
+framingham,LightGBM,RO+TL,correlation,KNN,pr_auc_average_precision,0.2417284808470059,0.36082930947374514,50
+framingham,LightGBM,RO+TL,correlation,KNN,brier_score,0.19963413915698944,0.21508372751671292,50
+framingham,LightGBM,RO+TL,correlation,KNN,rmse_probability,0.4468040220767493,0.463771200238977,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,accuracy,0.8283608490566038,0.8683077830188679,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,precision,0.02812500000000001,1.0,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,recall_sensitivity,0.0016423357664233583,0.05871323529411765,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,specificity,0.9879513063217571,1.0,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,f1,0.00310344827586207,0.10750733998825603,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,mcc,-0.022008332937579887,0.18007591713001858,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,roc_auc,0.6255724515712532,0.7143742928055301,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,pr_auc_average_precision,0.22051807271807355,0.29849795548687424,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,brier_score,0.1091458183066007,0.13995051461674105,50
+framingham,Stacking (XGB meta),RO+TL,correlation,KNN,rmse_probability,0.3303722161122983,0.37409050900426494,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,accuracy,0.8236438679245283,0.8751179245283018,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,precision,0.0,0.5,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,recall_sensitivity,0.0,0.02725683407501589,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,specificity,0.9890094216247646,0.9986555069537909,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,f1,0.0,0.05048701298701298,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,mcc,-0.03232107604500795,0.0825256766816337,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,roc_auc,0.6017252851915784,0.6871229914847672,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,pr_auc_average_precision,0.1786926464747421,0.2776173361712344,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,brier_score,0.11029597222222223,0.14311034853249474,50
+framingham,ExtraTrees,RO+TL,correlation,MICE,rmse_probability,0.3320958319919568,0.3782992709577922,50
+framingham,CatBoost,RO+TL,correlation,MICE,accuracy,0.6037735849056604,0.6607606132075472,50
+framingham,CatBoost,RO+TL,correlation,MICE,precision,0.18453248441462142,0.2791585516997167,50
+framingham,CatBoost,RO+TL,correlation,MICE,recall_sensitivity,0.4856791338582677,0.6810595680824688,50
+framingham,CatBoost,RO+TL,correlation,MICE,specificity,0.6047499249686633,0.6701005647186428,50
+framingham,CatBoost,RO+TL,correlation,MICE,f1,0.2722874282080427,0.3849427483363039,50
+framingham,CatBoost,RO+TL,correlation,MICE,mcc,0.09356067456173034,0.2344896184530673,50
+framingham,CatBoost,RO+TL,correlation,MICE,roc_auc,0.6327067014982828,0.7188560227527099,50
+framingham,CatBoost,RO+TL,correlation,MICE,pr_auc_average_precision,0.21801243873792528,0.3607949270562223,50
+framingham,CatBoost,RO+TL,correlation,MICE,brier_score,0.20332076848509803,0.22430281027092963,50
+framingham,CatBoost,RO+TL,correlation,MICE,rmse_probability,0.450910921144754,0.47360334079327004,50
+framingham,LightGBM,RO+TL,correlation,MICE,accuracy,0.6181898584905661,0.6772700471698113,50
+framingham,LightGBM,RO+TL,correlation,MICE,precision,0.19520432286389733,0.2630930558802899,50
+framingham,LightGBM,RO+TL,correlation,MICE,recall_sensitivity,0.4820741218718438,0.6321285883397455,50
+framingham,LightGBM,RO+TL,correlation,MICE,specificity,0.6293167684901259,0.6944007684873058,50
+framingham,LightGBM,RO+TL,correlation,MICE,f1,0.278037801813613,0.3685536316437403,50
+framingham,LightGBM,RO+TL,correlation,MICE,mcc,0.10001060934321172,0.21917306331631062,50
+framingham,LightGBM,RO+TL,correlation,MICE,roc_auc,0.6188736517745929,0.7020557199778166,50
+framingham,LightGBM,RO+TL,correlation,MICE,pr_auc_average_precision,0.23447912311714758,0.33719349109592034,50
+framingham,LightGBM,RO+TL,correlation,MICE,brier_score,0.19893573784796278,0.21896304303218186,50
+framingham,LightGBM,RO+TL,correlation,MICE,rmse_probability,0.4460213372620768,0.4679347551738934,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,accuracy,0.8218160377358491,0.8653007075471698,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,precision,0.134375,0.7312499999999998,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,recall_sensitivity,0.008029268292682927,0.053730769230769235,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,specificity,0.9851007702859556,0.9972583805127971,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,f1,0.015320433161725546,0.09733389402859546,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,mcc,0.0010319360100890468,0.13983098520951592,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,roc_auc,0.6313896491234192,0.7131568151062705,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,pr_auc_average_precision,0.20579711440386386,0.30814642377286217,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,brier_score,0.11333831680184923,0.13815735359908504,50
+framingham,Stacking (XGB meta),RO+TL,correlation,MICE,rmse_probability,0.33665491591681557,0.37169523864944054,50
+cleveland,ExtraTrees,RO+TL,correlation,median,accuracy,0.725,0.9180327868852459,50
+cleveland,ExtraTrees,RO+TL,correlation,median,precision,0.6581133540372671,0.9411764705882353,50
+cleveland,ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.72,0.9620258620689656,50
+cleveland,ExtraTrees,RO+TL,correlation,median,specificity,0.7233585858585858,0.925984990619137,50
+cleveland,ExtraTrees,RO+TL,correlation,median,f1,0.6852386237513873,0.9245548654244307,50
+cleveland,ExtraTrees,RO+TL,correlation,median,mcc,0.44477119088949435,0.8384633766419479,50
+cleveland,ExtraTrees,RO+TL,correlation,median,roc_auc,0.8035187908496733,0.9561689756122755,50
+cleveland,ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.6772022375886292,0.9454749906283288,50
+cleveland,ExtraTrees,RO+TL,correlation,median,brier_score,0.07958225865209473,0.18127806921675776,50
+cleveland,ExtraTrees,RO+TL,correlation,median,rmse_probability,0.28210227851645214,0.42573465700133123,50
+cleveland,CatBoost,RO+TL,correlation,median,accuracy,0.7577868852459015,0.9307377049180328,50
+cleveland,CatBoost,RO+TL,correlation,median,precision,0.656764481707317,0.9124776785714286,50
+cleveland,CatBoost,RO+TL,correlation,median,recall_sensitivity,0.8243386243386243,1.0,50
+cleveland,CatBoost,RO+TL,correlation,median,specificity,0.6161239495798319,0.9025,50
+cleveland,CatBoost,RO+TL,correlation,median,f1,0.7608181818181818,0.9297606793618116,50
+cleveland,CatBoost,RO+TL,correlation,median,mcc,0.5251486661586111,0.8639891808003552,50
+cleveland,CatBoost,RO+TL,correlation,median,roc_auc,0.8168769841269841,0.9909841954022989,50
+cleveland,CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.7563194744101187,0.9918758379453805,50
+cleveland,CatBoost,RO+TL,correlation,median,brier_score,0.07292718766575373,0.16449170478552702,50
+cleveland,CatBoost,RO+TL,correlation,median,rmse_probability,0.27004815337081384,0.40555759016616055,50
+cleveland,LightGBM,RO+TL,correlation,median,accuracy,0.7540983606557377,0.9471311475409836,50
+cleveland,LightGBM,RO+TL,correlation,median,precision,0.6427951388888888,0.931025641025641,50
+cleveland,LightGBM,RO+TL,correlation,median,recall_sensitivity,0.8202978056426332,1.0,50
+cleveland,LightGBM,RO+TL,correlation,median,specificity,0.6347991071428571,0.938514173998045,50
+cleveland,LightGBM,RO+TL,correlation,median,f1,0.737988115449915,0.9492307692307692,50
+cleveland,LightGBM,RO+TL,correlation,median,mcc,0.5244322302586926,0.8975278929660275,50
+cleveland,LightGBM,RO+TL,correlation,median,roc_auc,0.8063045288045287,0.9745314900153611,50
+cleveland,LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.7297377258646218,0.9783046403827069,50
+cleveland,LightGBM,RO+TL,correlation,median,brier_score,0.06714860985550578,0.16130002398397958,50
+cleveland,LightGBM,RO+TL,correlation,median,rmse_probability,0.2590151023806822,0.4016216115920953,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,accuracy,0.7377049180327869,0.9397540983606556,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,precision,0.6871978021978022,0.9615384615384616,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,recall_sensitivity,0.6096428571428572,0.954,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,specificity,0.7284545454545455,0.971038961038961,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,f1,0.6937878787878788,0.935593220338983,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,mcc,0.4459675010830487,0.8792325015114463,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,roc_auc,0.7706290106951872,0.9821774193548387,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,pr_auc_average_precision,0.6101104239800199,0.9730641252333135,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,brier_score,0.08209701927005396,0.2029102290418874,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,median,rmse_probability,0.28652205110953743,0.45044611407876967,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,accuracy,0.7377049180327869,0.8979508196721311,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,precision,0.6666666666666666,0.9927419354838709,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,recall_sensitivity,0.630462962962963,0.8948275862068965,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,specificity,0.7591800356506239,0.9927419354838709,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,f1,0.6923076923076923,0.9014925373134328,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,mcc,0.4746556511003762,0.8011311588415944,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,roc_auc,0.825305944055944,0.971119073275862,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,pr_auc_average_precision,0.6715916019467235,0.9805684937850748,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,brier_score,0.10476383754560095,0.17481971222181653,50
+cleveland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,rmse_probability,0.32367242135520546,0.41811440876963085,50
+cleveland,Soft voting,RO+TL,correlation,median,accuracy,0.7450819672131148,0.9016393442622951,50
+cleveland,Soft voting,RO+TL,correlation,median,precision,0.6474137931034483,0.8806985294117646,50
+cleveland,Soft voting,RO+TL,correlation,median,recall_sensitivity,0.7759803921568627,0.9712719298245615,50
+cleveland,Soft voting,RO+TL,correlation,median,specificity,0.6310344827586207,0.8838068181818182,50
+cleveland,Soft voting,RO+TL,correlation,median,f1,0.7313461538461538,0.9089175485008818,50
+cleveland,Soft voting,RO+TL,correlation,median,mcc,0.4989310620245551,0.8036692211571236,50
+cleveland,Soft voting,RO+TL,correlation,median,roc_auc,0.8277446754563894,0.9769569303694018,50
+cleveland,Soft voting,RO+TL,correlation,median,pr_auc_average_precision,0.7598912995324674,0.957059329280542,50
+cleveland,Soft voting,RO+TL,correlation,median,brier_score,0.07226743437664779,0.16094545178566577,50
+cleveland,Soft voting,RO+TL,correlation,median,rmse_probability,0.26882535770474747,0.4011538602351553,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,accuracy,0.7450819672131148,0.9143442622950819,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,precision,0.6624461206896551,0.9258928571428572,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.6713541666666666,0.9515374331550802,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,specificity,0.7160714285714286,0.9476136363636364,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,f1,0.7073703703703704,0.8963201235203294,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,mcc,0.486290989103064,0.8236987613346305,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,roc_auc,0.7824369369369369,0.9527232142857143,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.7113715388656022,0.9427855680820318,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,brier_score,0.10546778593538572,0.19743570263117122,50
+cleveland,Drop-one: ExtraTrees,RO+TL,correlation,median,rmse_probability,0.32475803401029113,0.444337357234146,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,accuracy,0.7377049180327869,0.9143442622950819,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,precision,0.655615763546798,0.91925,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,recall_sensitivity,0.696969696969697,0.9162258064516129,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,specificity,0.6825,0.9437091503267974,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,f1,0.7148921832884098,0.8976425052779733,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,mcc,0.47381180328967115,0.8243160586123125,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,roc_auc,0.7546324002574003,0.9362273706896551,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.6590378245541992,0.9183871436698076,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,brier_score,0.10948903903286487,0.21391040570705092,50
+cleveland,Drop-one: CatBoost,RO+TL,correlation,median,rmse_probability,0.33088656842666947,0.46250430671908527,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,accuracy,0.6885245901639344,0.8852459016393442,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,precision,0.6431153846153846,0.9897727272727272,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,recall_sensitivity,0.513235294117647,0.8416387959866221,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,specificity,0.7444642857142857,0.9933823529411764,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,f1,0.6019872813990461,0.8559523809523809,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,mcc,0.3180121027050207,0.7695867511318177,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,roc_auc,0.7652907925407925,0.9635294117647059,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.6771560383867802,0.9672179915427193,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,brier_score,0.10354487267419449,0.21529761180692988,50
+cleveland,Drop-one: LightGBM,RO+TL,correlation,median,rmse_probability,0.3217761118496502,0.46400167928553304,50
+cleveland,XGBoost,RO+TL,correlation,median,accuracy,0.7377049180327869,0.8852459016393442,50
+cleveland,XGBoost,RO+TL,correlation,median,precision,0.6286907327586208,0.847960372960373,50
+cleveland,XGBoost,RO+TL,correlation,median,recall_sensitivity,0.7129310344827586,0.9849999999999999,50
+cleveland,XGBoost,RO+TL,correlation,median,specificity,0.65625,0.8881746031746032,50
+cleveland,XGBoost,RO+TL,correlation,median,f1,0.6985384615384616,0.8766995614035087,50
+cleveland,XGBoost,RO+TL,correlation,median,mcc,0.47717931453057316,0.7731675403493298,50
+cleveland,XGBoost,RO+TL,correlation,median,roc_auc,0.830010775862069,0.9674441687344913,50
+cleveland,XGBoost,RO+TL,correlation,median,pr_auc_average_precision,0.7565924281889939,0.9654065152818001,50
+cleveland,XGBoost,RO+TL,correlation,median,brier_score,0.07878445393753483,0.15327067157161067,50
+cleveland,XGBoost,RO+TL,correlation,median,rmse_probability,0.28068104150533657,0.39149753217712147,50
+cleveland,LogisticRegression,RO+TL,correlation,median,accuracy,0.8032786885245902,0.9344262295081968,50
+cleveland,LogisticRegression,RO+TL,correlation,median,precision,0.7241379310344828,0.9608173076923077,50
+cleveland,LogisticRegression,RO+TL,correlation,median,recall_sensitivity,0.7488636363636364,0.9629464285714285,50
+cleveland,LogisticRegression,RO+TL,correlation,median,specificity,0.7777777777777778,0.9714285714285714,50
+cleveland,LogisticRegression,RO+TL,correlation,median,f1,0.7629310344827586,0.9363636363636364,50
+cleveland,LogisticRegression,RO+TL,correlation,median,mcc,0.6042669861740647,0.868894167727994,50
+cleveland,LogisticRegression,RO+TL,correlation,median,roc_auc,0.901832974137931,0.995445054945055,50
+cleveland,LogisticRegression,RO+TL,correlation,median,pr_auc_average_precision,0.8594248531889338,0.9938691250376034,50
+cleveland,LogisticRegression,RO+TL,correlation,median,brier_score,0.07200630974760912,0.12655675007793127,50
+cleveland,LogisticRegression,RO+TL,correlation,median,rmse_probability,0.26833717082564335,0.35574773457892367,50
+cleveland,SVM,RO+TL,correlation,median,accuracy,0.7741803278688524,0.9180327868852459,50
+cleveland,SVM,RO+TL,correlation,median,precision,0.682711038961039,0.915563725490196,50
+cleveland,SVM,RO+TL,correlation,median,recall_sensitivity,0.7822544642857143,1.0,50
+cleveland,SVM,RO+TL,correlation,median,specificity,0.7026515151515151,0.9070454545454545,50
+cleveland,SVM,RO+TL,correlation,median,f1,0.7608181818181818,0.9286314904351481,50
+cleveland,SVM,RO+TL,correlation,median,mcc,0.5489911040332383,0.846863539901318,50
+cleveland,SVM,RO+TL,correlation,median,roc_auc,0.8621293706293706,0.9813730842911877,50
+cleveland,SVM,RO+TL,correlation,median,pr_auc_average_precision,0.7856654483464448,0.979627515279859,50
+cleveland,SVM,RO+TL,correlation,median,brier_score,0.07016224631388891,0.14186107501683723,50
+cleveland,SVM,RO+TL,correlation,median,rmse_probability,0.2648708236406867,0.37664247059105926,50
+cleveland,ExtraTrees,none,correlation,median,accuracy,0.7213114754098361,0.9180327868852459,50
+cleveland,ExtraTrees,none,correlation,median,precision,0.623837760910816,0.8960294117647059,50
+cleveland,ExtraTrees,none,correlation,median,recall_sensitivity,0.75078125,0.9919642857142856,50
+cleveland,ExtraTrees,none,correlation,median,specificity,0.6425526819923372,0.8967857142857143,50
+cleveland,ExtraTrees,none,correlation,median,f1,0.69792459356624,0.9115629984051036,50
+cleveland,ExtraTrees,none,correlation,median,mcc,0.4462641990957311,0.8446307027348651,50
+cleveland,ExtraTrees,none,correlation,median,roc_auc,0.805334051724138,0.9646514161220043,50
+cleveland,ExtraTrees,none,correlation,median,pr_auc_average_precision,0.64714222969937,0.9624734495515228,50
+cleveland,ExtraTrees,none,correlation,median,brier_score,0.08599613843351549,0.1760635883424408,50
+cleveland,ExtraTrees,none,correlation,median,rmse_probability,0.29323074511078917,0.4195991679061092,50
+cleveland,CatBoost,none,correlation,median,accuracy,0.8360655737704918,0.9836065573770492,50
+cleveland,CatBoost,none,correlation,median,precision,0.7248432601880878,1.0,50
+cleveland,CatBoost,none,correlation,median,recall_sensitivity,0.7761538461538462,1.0,50
+cleveland,CatBoost,none,correlation,median,specificity,0.7954411764705882,1.0,50
+cleveland,CatBoost,none,correlation,median,f1,0.7935416666666667,0.9832866479925303,50
+cleveland,CatBoost,none,correlation,median,mcc,0.6447100252430634,0.9675182805064764,50
+cleveland,CatBoost,none,correlation,median,roc_auc,0.8472035267196123,0.9913936781609196,50
+cleveland,CatBoost,none,correlation,median,pr_auc_average_precision,0.7719426621200859,0.993577302631579,50
+cleveland,CatBoost,none,correlation,median,brier_score,0.07126852345802791,0.1505728607945319,50
+cleveland,CatBoost,none,correlation,median,rmse_probability,0.2669511491312157,0.3879937319781202,50
+cleveland,LightGBM,none,correlation,median,accuracy,0.7704918032786885,0.9471311475409836,50
+cleveland,LightGBM,none,correlation,median,precision,0.7206676136363637,0.9541208791208791,50
+cleveland,LightGBM,none,correlation,median,recall_sensitivity,0.8048214285714286,0.9703877005347593,50
+cleveland,LightGBM,none,correlation,median,specificity,0.7337745098039216,0.9598214285714286,50
+cleveland,LightGBM,none,correlation,median,f1,0.77578125,0.9448701298701299,50
+cleveland,LightGBM,none,correlation,median,mcc,0.5434257144917345,0.8943041417030139,50
+cleveland,LightGBM,none,correlation,median,roc_auc,0.8245749546152772,0.9773090167966828,50
+cleveland,LightGBM,none,correlation,median,pr_auc_average_precision,0.7105002743749943,0.9782049016075302,50
+cleveland,LightGBM,none,correlation,median,brier_score,0.0699909056529792,0.16246431515290138,50
+cleveland,LightGBM,none,correlation,median,rmse_probability,0.2645578967237524,0.40306737651643526,50
+cleveland,Stacking (XGB meta),none,correlation,median,accuracy,0.7614754098360655,0.9180327868852459,50
+cleveland,Stacking (XGB meta),none,correlation,median,precision,0.75,1.0,50
+cleveland,Stacking (XGB meta),none,correlation,median,recall_sensitivity,0.6286764705882353,0.8983928571428572,50
+cleveland,Stacking (XGB meta),none,correlation,median,specificity,0.8435406698564593,1.0,50
+cleveland,Stacking (XGB meta),none,correlation,median,f1,0.7328626444159179,0.9115629984051036,50
+cleveland,Stacking (XGB meta),none,correlation,median,mcc,0.5644234286452843,0.8360648077064989,50
+cleveland,Stacking (XGB meta),none,correlation,median,roc_auc,0.8429425675675676,0.958955608834641,50
+cleveland,Stacking (XGB meta),none,correlation,median,pr_auc_average_precision,0.7474658334316138,0.9544798336166266,50
+cleveland,Stacking (XGB meta),none,correlation,median,brier_score,0.08805233603774473,0.159316724832327,50
+cleveland,Stacking (XGB meta),none,correlation,median,rmse_probability,0.29673439126232365,0.3991250285284432,50
+cleveland,ExtraTrees,RO,correlation,median,accuracy,0.7086065573770491,0.9016393442622951,50
+cleveland,ExtraTrees,RO,correlation,median,precision,0.6171052631578947,0.9006756756756756,50
+cleveland,ExtraTrees,RO,correlation,median,recall_sensitivity,0.731787330316742,0.9672413793103448,50
+cleveland,ExtraTrees,RO,correlation,median,specificity,0.6112862862862862,0.8975,50
+cleveland,ExtraTrees,RO,correlation,median,f1,0.6937878787878788,0.9083190394511149,50
+cleveland,ExtraTrees,RO,correlation,median,mcc,0.4023165325133763,0.8084988257331036,50
+cleveland,ExtraTrees,RO,correlation,median,roc_auc,0.7938206588941884,0.9535811978969306,50
+cleveland,ExtraTrees,RO,correlation,median,pr_auc_average_precision,0.7025873879414666,0.9520185997183278,50
+cleveland,ExtraTrees,RO,correlation,median,brier_score,0.09230524590163933,0.18478963570127507,50
+cleveland,ExtraTrees,RO,correlation,median,rmse_probability,0.3038158996868244,0.429864537947927,50
+cleveland,CatBoost,RO,correlation,median,accuracy,0.7868852459016393,0.9344262295081968,50
+cleveland,CatBoost,RO,correlation,median,precision,0.6900541795665635,0.9452509652509652,50
+cleveland,CatBoost,RO,correlation,median,recall_sensitivity,0.8033333333333333,1.0,50
+cleveland,CatBoost,RO,correlation,median,specificity,0.6769432773109244,0.9354910714285715,50
+cleveland,CatBoost,RO,correlation,median,f1,0.7619548407052273,0.938967803030303,50
+cleveland,CatBoost,RO,correlation,median,mcc,0.5757828464800382,0.8708293527361997,50
+cleveland,CatBoost,RO,correlation,median,roc_auc,0.8432158213408213,0.9848990987460815,50
+cleveland,CatBoost,RO,correlation,median,pr_auc_average_precision,0.807553699737363,0.9879896940627431,50
+cleveland,CatBoost,RO,correlation,median,brier_score,0.08344598851447754,0.14685696302021362,50
+cleveland,CatBoost,RO,correlation,median,rmse_probability,0.28886838440874624,0.38314920798616553,50
+cleveland,LightGBM,RO,correlation,median,accuracy,0.8360655737704918,0.9508196721311475,50
+cleveland,LightGBM,RO,correlation,median,precision,0.7036813186813187,0.956555944055944,50
+cleveland,LightGBM,RO,correlation,median,recall_sensitivity,0.8582512315270936,1.0,50
+cleveland,LightGBM,RO,correlation,median,specificity,0.7444642857142857,0.9634615384615385,50
+cleveland,LightGBM,RO,correlation,median,f1,0.8036734693877552,0.9504445679355377,50
+cleveland,LightGBM,RO,correlation,median,mcc,0.6692221656835671,0.9021269564792878,50
+cleveland,LightGBM,RO,correlation,median,roc_auc,0.8002976190476191,0.9696969696969697,50
+cleveland,LightGBM,RO,correlation,median,pr_auc_average_precision,0.5879762027589426,0.9717976570588133,50
+cleveland,LightGBM,RO,correlation,median,brier_score,0.07944707581654838,0.1618481223834196,50
+cleveland,LightGBM,RO,correlation,median,rmse_probability,0.2818632148567995,0.4022782938617628,50
+cleveland,Stacking (XGB meta),RO,correlation,median,accuracy,0.7413934426229508,0.910655737704918,50
+cleveland,Stacking (XGB meta),RO,correlation,median,precision,0.6830965909090909,0.955054347826087,50
+cleveland,Stacking (XGB meta),RO,correlation,median,recall_sensitivity,0.6399209486166008,0.9158514492753623,50
+cleveland,Stacking (XGB meta),RO,correlation,median,specificity,0.7299636174636175,0.9694839015151515,50
+cleveland,Stacking (XGB meta),RO,correlation,median,f1,0.6700757575757575,0.8729011194029851,50
+cleveland,Stacking (XGB meta),RO,correlation,median,mcc,0.4668598111791168,0.8041245255662082,50
+cleveland,Stacking (XGB meta),RO,correlation,median,roc_auc,0.8119779730073848,0.9811445677977936,50
+cleveland,Stacking (XGB meta),RO,correlation,median,pr_auc_average_precision,0.6541260191855237,0.9792878833160544,50
+cleveland,Stacking (XGB meta),RO,correlation,median,brier_score,0.0779733691532967,0.17082177986396033,50
+cleveland,Stacking (XGB meta),RO,correlation,median,rmse_probability,0.27921450972321876,0.413288197089196,50
+cleveland,ExtraTrees,TL,correlation,median,accuracy,0.725,0.9180327868852459,50
+cleveland,ExtraTrees,TL,correlation,median,precision,0.6476562499999999,0.932816091954023,50
+cleveland,ExtraTrees,TL,correlation,median,recall_sensitivity,0.7185714285714285,0.9705990783410138,50
+cleveland,ExtraTrees,TL,correlation,median,specificity,0.6076001955034214,0.9339285714285713,50
+cleveland,ExtraTrees,TL,correlation,median,f1,0.6998447204968944,0.9145851917930419,50
+cleveland,ExtraTrees,TL,correlation,median,mcc,0.450370721205146,0.8363462453612969,50
+cleveland,ExtraTrees,TL,correlation,median,roc_auc,0.789353354978355,0.9678679653679655,50
+cleveland,ExtraTrees,TL,correlation,median,pr_auc_average_precision,0.6956783830970537,0.9667363498568523,50
+cleveland,ExtraTrees,TL,correlation,median,brier_score,0.0862549726775956,0.1926913114754098,50
+cleveland,ExtraTrees,TL,correlation,median,rmse_probability,0.29368855642042524,0.43896400564041493,50
+cleveland,CatBoost,TL,correlation,median,accuracy,0.8032786885245902,0.9344262295081968,50
+cleveland,CatBoost,TL,correlation,median,precision,0.7107142857142857,0.9357226107226108,50
+cleveland,CatBoost,TL,correlation,median,recall_sensitivity,0.7795634920634921,0.9705990783410138,50
+cleveland,CatBoost,TL,correlation,median,specificity,0.7578108672936259,0.938514173998045,50
+cleveland,CatBoost,TL,correlation,median,f1,0.7889285714285714,0.938967803030303,50
+cleveland,CatBoost,TL,correlation,median,mcc,0.6042890855952088,0.872535677704417,50
+cleveland,CatBoost,TL,correlation,median,roc_auc,0.8414630417054986,0.976418918918919,50
+cleveland,CatBoost,TL,correlation,median,pr_auc_average_precision,0.7282581093661614,0.9738129762424041,50
+cleveland,CatBoost,TL,correlation,median,brier_score,0.07794301801298162,0.15096641284834106,50
+cleveland,CatBoost,TL,correlation,median,rmse_probability,0.2791711365731341,0.3885401800073039,50
+cleveland,LightGBM,TL,correlation,median,accuracy,0.7577868852459015,0.9180327868852459,50
+cleveland,LightGBM,TL,correlation,median,precision,0.6690860215053763,0.9216346153846154,50
+cleveland,LightGBM,TL,correlation,median,recall_sensitivity,0.78125,0.9677455357142857,50
+cleveland,LightGBM,TL,correlation,median,specificity,0.6902521008403362,0.9407754010695187,50
+cleveland,LightGBM,TL,correlation,median,f1,0.7551158846806104,0.9107911287653094,50
+cleveland,LightGBM,TL,correlation,median,mcc,0.5402450827390467,0.8353715412849805,50
+cleveland,LightGBM,TL,correlation,median,roc_auc,0.8854798734705228,0.9887729285262491,50
+cleveland,LightGBM,TL,correlation,median,pr_auc_average_precision,0.8285499501860936,0.9862556449310372,50
+cleveland,LightGBM,TL,correlation,median,brier_score,0.06410770237203892,0.15101325649451064,50
+cleveland,LightGBM,TL,correlation,median,rmse_probability,0.2531943032165415,0.38835992207383224,50
+cleveland,Stacking (XGB meta),TL,correlation,median,accuracy,0.7213114754098361,0.9180327868852459,50
+cleveland,Stacking (XGB meta),TL,correlation,median,precision,0.6365421455938698,1.0,50
+cleveland,Stacking (XGB meta),TL,correlation,median,recall_sensitivity,0.5477272727272727,0.9238425925925926,50
+cleveland,Stacking (XGB meta),TL,correlation,median,specificity,0.7456341911764707,1.0,50
+cleveland,Stacking (XGB meta),TL,correlation,median,f1,0.5871794871794872,0.9160208643815201,50
+cleveland,Stacking (XGB meta),TL,correlation,median,mcc,0.3672044996035775,0.836200779502229,50
+cleveland,Stacking (XGB meta),TL,correlation,median,roc_auc,0.8148597566058181,0.976795045045045,50
+cleveland,Stacking (XGB meta),TL,correlation,median,pr_auc_average_precision,0.7393927900189659,0.9800961040119742,50
+cleveland,Stacking (XGB meta),TL,correlation,median,brier_score,0.09009007058706064,0.1846217201551602,50
+cleveland,Stacking (XGB meta),TL,correlation,median,rmse_probability,0.300084884387145,0.42961308051122554,50
+cleveland,ExtraTrees,RO+TL,none,median,accuracy,0.6922131147540983,0.9016393442622951,50
+cleveland,ExtraTrees,RO+TL,none,median,precision,0.6089972527472527,0.9178846153846154,50
+cleveland,ExtraTrees,RO+TL,none,median,recall_sensitivity,0.6827692307692308,0.9639880952380953,50
+cleveland,ExtraTrees,RO+TL,none,median,specificity,0.6482142857142857,0.9214988425925925,50
+cleveland,ExtraTrees,RO+TL,none,median,f1,0.65859375,0.896551724137931,50
+cleveland,ExtraTrees,RO+TL,none,median,mcc,0.37823332636646456,0.8044076053615108,50
+cleveland,ExtraTrees,RO+TL,none,median,roc_auc,0.7824848484848484,0.9574544064937802,50
+cleveland,ExtraTrees,RO+TL,none,median,pr_auc_average_precision,0.6828665126565308,0.9515454264456364,50
+cleveland,ExtraTrees,RO+TL,none,median,brier_score,0.09311409836065573,0.20154737704918033,50
+cleveland,ExtraTrees,RO+TL,none,median,rmse_probability,0.30512726945878915,0.4488558501777437,50
+cleveland,CatBoost,RO+TL,none,median,accuracy,0.7741803278688524,0.9180327868852459,50
+cleveland,CatBoost,RO+TL,none,median,precision,0.6798402255639098,0.9535227272727272,50
+cleveland,CatBoost,RO+TL,none,median,recall_sensitivity,0.6818181818181818,0.9230769230769231,50
+cleveland,CatBoost,RO+TL,none,median,specificity,0.756941031941032,0.9687565308254964,50
+cleveland,CatBoost,RO+TL,none,median,f1,0.7332816377171215,0.9167385677308024,50
+cleveland,CatBoost,RO+TL,none,median,mcc,0.5481596329483452,0.8364007266309011,50
+cleveland,CatBoost,RO+TL,none,median,roc_auc,0.86875,0.9735604395604395,50
+cleveland,CatBoost,RO+TL,none,median,pr_auc_average_precision,0.829147293832695,0.9651242273430044,50
+cleveland,CatBoost,RO+TL,none,median,brier_score,0.07132898435853444,0.15167581698636834,50
+cleveland,CatBoost,RO+TL,none,median,rmse_probability,0.26707477002533286,0.38935741476274,50
+cleveland,LightGBM,RO+TL,none,median,accuracy,0.8032786885245902,0.9508196721311475,50
+cleveland,LightGBM,RO+TL,none,median,precision,0.7280594405594406,0.9594541910331383,50
+cleveland,LightGBM,RO+TL,none,median,recall_sensitivity,0.783307453416149,1.0,50
+cleveland,LightGBM,RO+TL,none,median,specificity,0.7241741071428571,0.9681818181818181,50
+cleveland,LightGBM,RO+TL,none,median,f1,0.7657857142857143,0.9520296643247462,50
+cleveland,LightGBM,RO+TL,none,median,mcc,0.5971180486541996,0.9021269564792878,50
+cleveland,LightGBM,RO+TL,none,median,roc_auc,0.8732388444888445,0.9800006366182837,50
+cleveland,LightGBM,RO+TL,none,median,pr_auc_average_precision,0.8064534113214987,0.9729549434811916,50
+cleveland,LightGBM,RO+TL,none,median,brier_score,0.05556909253495373,0.1344256632262138,50
+cleveland,LightGBM,RO+TL,none,median,rmse_probability,0.2357297522484939,0.36664016277657535,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,accuracy,0.7213114754098361,0.8815573770491802,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,precision,0.6731884057971014,0.94875,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,recall_sensitivity,0.5616596638655462,0.8432692307692308,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,specificity,0.7672286184210526,0.9666666666666667,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,f1,0.6572727272727272,0.8602941176470589,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,mcc,0.4400735980237971,0.7617102684547075,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,roc_auc,0.7916462410242248,0.9337271660801072,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,pr_auc_average_precision,0.703401321696012,0.936408060638673,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,brier_score,0.11633594580812973,0.19687245856000454,50
+cleveland,Stacking (XGB meta),RO+TL,none,median,rmse_probability,0.34107795273609404,0.44369459049891496,50
+cleveland,ExtraTrees,RO+TL,RFE,median,accuracy,0.7049180327868853,0.9016393442622951,50
+cleveland,ExtraTrees,RO+TL,RFE,median,precision,0.5770698924731182,0.8862162162162162,50
+cleveland,ExtraTrees,RO+TL,RFE,median,recall_sensitivity,0.7115384615384616,0.9919642857142856,50
+cleveland,ExtraTrees,RO+TL,RFE,median,specificity,0.6258035714285715,0.8857638888888888,50
+cleveland,ExtraTrees,RO+TL,RFE,median,f1,0.6816620879120879,0.8983928571428572,50
+cleveland,ExtraTrees,RO+TL,RFE,median,mcc,0.43161130159946504,0.8087812439241783,50
+cleveland,ExtraTrees,RO+TL,RFE,median,roc_auc,0.7890575687753107,0.9467381174277726,50
+cleveland,ExtraTrees,RO+TL,RFE,median,pr_auc_average_precision,0.7254810528926161,0.9341974160302555,50
+cleveland,ExtraTrees,RO+TL,RFE,median,brier_score,0.09364183970856103,0.20048761384335154,50
+cleveland,ExtraTrees,RO+TL,RFE,median,rmse_probability,0.30597341532954986,0.44769037597907374,50
+cleveland,CatBoost,RO+TL,RFE,median,accuracy,0.7540983606557377,0.9471311475409836,50
+cleveland,CatBoost,RO+TL,RFE,median,precision,0.6729166666666666,0.9420366795366795,50
+cleveland,CatBoost,RO+TL,RFE,median,recall_sensitivity,0.75375,1.0,50
+cleveland,CatBoost,RO+TL,RFE,median,specificity,0.6792857142857143,0.9357226107226108,50
+cleveland,CatBoost,RO+TL,RFE,median,f1,0.750922131147541,0.9416558441558441,50
+cleveland,CatBoost,RO+TL,RFE,median,mcc,0.5069579976742032,0.8980978463829445,50
+cleveland,CatBoost,RO+TL,RFE,median,roc_auc,0.8314945054945055,0.9773901098901099,50
+cleveland,CatBoost,RO+TL,RFE,median,pr_auc_average_precision,0.7430423755186415,0.9705303428680633,50
+cleveland,CatBoost,RO+TL,RFE,median,brier_score,0.07664259737182125,0.1642808479401625,50
+cleveland,CatBoost,RO+TL,RFE,median,rmse_probability,0.2768437256564657,0.4052936405530443,50
+cleveland,LightGBM,RO+TL,RFE,median,accuracy,0.7540983606557377,0.9344262295081968,50
+cleveland,LightGBM,RO+TL,RFE,median,precision,0.7185714285714285,0.9913461538461538,50
+cleveland,LightGBM,RO+TL,RFE,median,recall_sensitivity,0.708301404853129,0.9383403361344538,50
+cleveland,LightGBM,RO+TL,RFE,median,specificity,0.7456896551724138,0.9937499999999999,50
+cleveland,LightGBM,RO+TL,RFE,median,f1,0.7398026315789473,0.9271739130434783,50
+cleveland,LightGBM,RO+TL,RFE,median,mcc,0.5109445029385977,0.8665855723637862,50
+cleveland,LightGBM,RO+TL,RFE,median,roc_auc,0.8273538961038961,0.9753423693011793,50
+cleveland,LightGBM,RO+TL,RFE,median,pr_auc_average_precision,0.7406276497194576,0.9662516613056391,50
+cleveland,LightGBM,RO+TL,RFE,median,brier_score,0.06739607082105618,0.17953372263003564,50
+cleveland,LightGBM,RO+TL,RFE,median,rmse_probability,0.25960738536215827,0.42371387528946697,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,accuracy,0.6266393442622951,0.8487704918032787,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,precision,0.5601010101010101,0.8387096774193549,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,recall_sensitivity,0.530622009569378,0.869375,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,specificity,0.6081818181818182,0.8981756756756757,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,f1,0.5703865623561896,0.8159863945578232,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,mcc,0.23710685343725058,0.6887557206082782,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,roc_auc,0.7812125374625375,0.9391593406593406,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,pr_auc_average_precision,0.673654029544387,0.9219214068015695,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,brier_score,0.10560887452584125,0.1992510389267375,50
+cleveland,Stacking (XGB meta),RO+TL,RFE,median,rmse_probability,0.32495801580265504,0.44637211759613155,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,accuracy,0.7413934426229508,0.9180327868852459,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,precision,0.6201048951048951,0.9266987829614604,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,recall_sensitivity,0.742824074074074,0.9344827586206896,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,specificity,0.6718390804597701,0.9304802955665025,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,f1,0.7248432601880878,0.9192908653846154,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,mcc,0.5008891985554491,0.8333036871484115,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,roc_auc,0.7438239538239538,0.9525630149420472,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,pr_auc_average_precision,0.622010001193785,0.9339332052731307,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,brier_score,0.08156058287795992,0.20935684881602912,50
+cleveland,ExtraTrees,RO+TL,correlation,KNN,rmse_probability,0.2855756493096964,0.4574467283293523,50
+cleveland,CatBoost,RO+TL,correlation,KNN,accuracy,0.7905737704918032,0.9016393442622951,50
+cleveland,CatBoost,RO+TL,correlation,KNN,precision,0.6810828877005348,0.9030748663101603,50
+cleveland,CatBoost,RO+TL,correlation,KNN,recall_sensitivity,0.8582512315270936,0.9933823529411764,50
+cleveland,CatBoost,RO+TL,correlation,KNN,specificity,0.700608108108108,0.894375,50
+cleveland,CatBoost,RO+TL,correlation,KNN,f1,0.7879610655737704,0.9136424731182795,50
+cleveland,CatBoost,RO+TL,correlation,KNN,mcc,0.592727476530835,0.8175431296227867,50
+cleveland,CatBoost,RO+TL,correlation,KNN,roc_auc,0.8671697719688544,0.9700824175824175,50
+cleveland,CatBoost,RO+TL,correlation,KNN,pr_auc_average_precision,0.7762305769483483,0.9647033030102798,50
+cleveland,CatBoost,RO+TL,correlation,KNN,brier_score,0.08345332159073826,0.1429805864416013,50
+cleveland,CatBoost,RO+TL,correlation,KNN,rmse_probability,0.2888828819185302,0.37812415648873426,50
+cleveland,LightGBM,RO+TL,correlation,KNN,accuracy,0.7577868852459015,0.9180327868852459,50
+cleveland,LightGBM,RO+TL,correlation,KNN,precision,0.6317857142857143,0.9089460784313724,50
+cleveland,LightGBM,RO+TL,correlation,KNN,recall_sensitivity,0.8288793103448275,1.0,50
+cleveland,LightGBM,RO+TL,correlation,KNN,specificity,0.6459459459459459,0.8926399613899614,50
+cleveland,LightGBM,RO+TL,correlation,KNN,f1,0.7467161016949153,0.9314320814320814,50
+cleveland,LightGBM,RO+TL,correlation,KNN,mcc,0.5499750493984064,0.8369168611924213,50
+cleveland,LightGBM,RO+TL,correlation,KNN,roc_auc,0.8171505376344086,0.9602085414585415,50
+cleveland,LightGBM,RO+TL,correlation,KNN,pr_auc_average_precision,0.7003811421781356,0.9713524868349007,50
+cleveland,LightGBM,RO+TL,correlation,KNN,brier_score,0.07023964303136754,0.1576884466894215,50
+cleveland,LightGBM,RO+TL,correlation,KNN,rmse_probability,0.26486972600553865,0.3970989404315537,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,accuracy,0.7413934426229508,0.9143442622950819,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,precision,0.7120000000000001,0.9535227272727272,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,recall_sensitivity,0.6092592592592593,0.9337445887445888,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,specificity,0.7822544642857143,0.9677455357142857,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,f1,0.6896595744680851,0.9043867924528302,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,mcc,0.4636635063472518,0.8304513096314707,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,roc_auc,0.8294377605153468,0.959681415286254,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,pr_auc_average_precision,0.697938951185467,0.9499812576692623,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,brier_score,0.0976749108087228,0.17930821548493642,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,KNN,rmse_probability,0.3125188610954013,0.42344743310089794,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,accuracy,0.725,0.910655737704918,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,precision,0.6816620879120879,0.9077712609970674,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,recall_sensitivity,0.6948717948717948,0.9562962962962962,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,specificity,0.6924899193548387,0.9160684121621622,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,f1,0.6912237762237762,0.8942234520927015,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,mcc,0.4434575506841088,0.8166595209767165,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,roc_auc,0.8013577586206896,0.9577496305437482,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,pr_auc_average_precision,0.7121098931177878,0.944517593009158,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,brier_score,0.08197657559198541,0.18259551912568306,50
+cleveland,ExtraTrees,RO+TL,correlation,MICE,rmse_probability,0.2863124403185936,0.4272870333276147,50
+cleveland,CatBoost,RO+TL,correlation,MICE,accuracy,0.7741803278688524,0.9180327868852459,50
+cleveland,CatBoost,RO+TL,correlation,MICE,precision,0.6796875,0.913718487394958,50
+cleveland,CatBoost,RO+TL,correlation,MICE,recall_sensitivity,0.8538865546218487,1.0,50
+cleveland,CatBoost,RO+TL,correlation,MICE,specificity,0.6962158808933002,0.8975,50
+cleveland,CatBoost,RO+TL,correlation,MICE,f1,0.7510526315789473,0.9209586466165414,50
+cleveland,CatBoost,RO+TL,correlation,MICE,mcc,0.5586976779203527,0.8465368441025859,50
+cleveland,CatBoost,RO+TL,correlation,MICE,roc_auc,0.865241935483871,0.9840075757575758,50
+cleveland,CatBoost,RO+TL,correlation,MICE,pr_auc_average_precision,0.7797652801132511,0.9842290024281963,50
+cleveland,CatBoost,RO+TL,correlation,MICE,brier_score,0.07496666562186113,0.14388936328133423,50
+cleveland,CatBoost,RO+TL,correlation,MICE,rmse_probability,0.2737787102626971,0.37932739242586777,50
+cleveland,LightGBM,RO+TL,correlation,MICE,accuracy,0.7741803278688524,0.9471311475409836,50
+cleveland,LightGBM,RO+TL,correlation,MICE,precision,0.6534976152623212,0.9017241379310345,50
+cleveland,LightGBM,RO+TL,correlation,MICE,recall_sensitivity,0.8599378881987577,1.0,50
+cleveland,LightGBM,RO+TL,correlation,MICE,specificity,0.6554148706896552,0.913718487394958,50
+cleveland,LightGBM,RO+TL,correlation,MICE,f1,0.7610079575596816,0.9464746772591857,50
+cleveland,LightGBM,RO+TL,correlation,MICE,mcc,0.5828738813676185,0.8980894242310876,50
+cleveland,LightGBM,RO+TL,correlation,MICE,roc_auc,0.812938596491228,0.9665846342031686,50
+cleveland,LightGBM,RO+TL,correlation,MICE,pr_auc_average_precision,0.6710184544018001,0.9672937141840297,50
+cleveland,LightGBM,RO+TL,correlation,MICE,brier_score,0.06560862637728679,0.16762867162423165,50
+cleveland,LightGBM,RO+TL,correlation,MICE,rmse_probability,0.25614015101121795,0.40938184714332343,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,accuracy,0.7577868852459015,0.910655737704918,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,precision,0.7160714285714286,0.9622962962962962,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,recall_sensitivity,0.6431153846153846,0.9,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,specificity,0.7954411764705882,0.970713601532567,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,f1,0.7181603773584905,0.9067890235210263,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,mcc,0.510477082741044,0.8216651034730871,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,roc_auc,0.8075457875457875,0.9655755494505495,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,pr_auc_average_precision,0.6434172099698325,0.9478532483852258,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,brier_score,0.09805362690393263,0.19636235493117862,50
+cleveland,Stacking (XGB meta),RO+TL,correlation,MICE,rmse_probability,0.31305175755114484,0.4431084461674562,50
+hungarian,ExtraTrees,RO+TL,correlation,median,accuracy,0.8487068965517242,0.9827586206896551,50
+hungarian,ExtraTrees,RO+TL,correlation,median,precision,0.8427083333333334,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.6564285714285715,0.9582857142857142,50
+hungarian,ExtraTrees,RO+TL,correlation,median,specificity,0.9350980392156862,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,median,f1,0.7782931354359925,0.9738394964594808,50
+hungarian,ExtraTrees,RO+TL,correlation,median,mcc,0.6721314083879735,0.9616118071240747,50
+hungarian,ExtraTrees,RO+TL,correlation,median,roc_auc,0.9286330409356726,0.9950986310986311,50
+hungarian,ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.8988218531468533,0.9926493055555555,50
+hungarian,ExtraTrees,RO+TL,correlation,median,brier_score,0.044244272030651344,0.11292626436781605,50
+hungarian,ExtraTrees,RO+TL,correlation,median,rmse_probability,0.21033318543110743,0.3359418239433061,50
+hungarian,CatBoost,RO+TL,correlation,median,accuracy,0.8142241379310344,0.9482758620689655,50
+hungarian,CatBoost,RO+TL,correlation,median,precision,0.6959134615384616,0.9642758620689655,50
+hungarian,CatBoost,RO+TL,correlation,median,recall_sensitivity,0.6909774436090226,0.9540584415584416,50
+hungarian,CatBoost,RO+TL,correlation,median,specificity,0.8163277511961723,0.9771527777777778,50
+hungarian,CatBoost,RO+TL,correlation,median,f1,0.7065945945945946,0.9326356589147287,50
+hungarian,CatBoost,RO+TL,correlation,median,mcc,0.5832525625936186,0.8892659019204849,50
+hungarian,CatBoost,RO+TL,correlation,median,roc_auc,0.9147141915434599,0.9948571843733134,50
+hungarian,CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.8662420124258865,0.9933682710388425,50
+hungarian,CatBoost,RO+TL,correlation,median,brier_score,0.051617656810878265,0.12334967079939509,50
+hungarian,CatBoost,RO+TL,correlation,median,rmse_probability,0.2271936360491914,0.3511633624206816,50
+hungarian,LightGBM,RO+TL,correlation,median,accuracy,0.8103448275862069,0.9482758620689655,50
+hungarian,LightGBM,RO+TL,correlation,median,precision,0.7,0.9897727272727272,50
+hungarian,LightGBM,RO+TL,correlation,median,recall_sensitivity,0.7,0.988157894736842,50
+hungarian,LightGBM,RO+TL,correlation,median,specificity,0.8306563706563707,0.9942307692307691,50
+hungarian,LightGBM,RO+TL,correlation,median,f1,0.7032142857142857,0.925984990619137,50
+hungarian,LightGBM,RO+TL,correlation,median,mcc,0.5496556137901742,0.8910513955721967,50
+hungarian,LightGBM,RO+TL,correlation,median,roc_auc,0.8674763832658569,0.9864402284781723,50
+hungarian,LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.8251406274461499,0.9750598116916851,50
+hungarian,LightGBM,RO+TL,correlation,median,brier_score,0.05255002361124311,0.1361515997590185,50
+hungarian,LightGBM,RO+TL,correlation,median,rmse_probability,0.2292374172281077,0.3689866842624105,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,accuracy,0.7586206896551724,0.9137931034482759,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,precision,0.6387700534759359,0.9467105263157894,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,recall_sensitivity,0.6080357142857142,0.9804347826086955,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,specificity,0.8010975609756098,0.9720436507936507,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,f1,0.6333928571428571,0.8901141670991177,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,mcc,0.4680334152726416,0.8207028922583866,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,roc_auc,0.8655563599313599,0.985,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,pr_auc_average_precision,0.7721034349124402,0.9607468528759922,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,brier_score,0.05920733614206258,0.13473759503667332,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,median,rmse_probability,0.2433084617317145,0.3670609228534184,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,accuracy,0.7758620689655172,0.944396551724138,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,precision,0.5836842105263158,0.9223846153846155,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,recall_sensitivity,0.6203869047619048,0.9620258620689656,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,specificity,0.8064484126984127,0.9515567765567765,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,f1,0.6455882352941177,0.9230769230769231,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,mcc,0.4926009515727962,0.8793609633518535,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,roc_auc,0.890258104298802,0.9835639880952382,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,pr_auc_average_precision,0.7961222839239217,0.9681095466941378,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,brier_score,0.05468517323234615,0.13285002594232292,50
+hungarian,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,rmse_probability,0.23383909965063068,0.36446376788787815,50
+hungarian,Soft voting,RO+TL,correlation,median,accuracy,0.7931034482758621,0.9482758620689655,50
+hungarian,Soft voting,RO+TL,correlation,median,precision,0.7260265700483092,1.0,50
+hungarian,Soft voting,RO+TL,correlation,median,recall_sensitivity,0.5678511705685618,0.9090909090909091,50
+hungarian,Soft voting,RO+TL,correlation,median,specificity,0.8454781704781704,1.0,50
+hungarian,Soft voting,RO+TL,correlation,median,f1,0.6666666666666666,0.9017241379310345,50
+hungarian,Soft voting,RO+TL,correlation,median,mcc,0.5445442583224454,0.8703733845795829,50
+hungarian,Soft voting,RO+TL,correlation,median,roc_auc,0.9011188126566416,0.9892347756410257,50
+hungarian,Soft voting,RO+TL,correlation,median,pr_auc_average_precision,0.8401114996818597,0.9754138034968153,50
+hungarian,Soft voting,RO+TL,correlation,median,brier_score,0.040156105049044585,0.12489430124992365,50
+hungarian,Soft voting,RO+TL,correlation,median,rmse_probability,0.20033251160885698,0.3534032452254897,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,accuracy,0.7931034482758621,0.9616379310344828,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,precision,0.6754901960784313,0.9574810606060606,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.6311141304347826,0.9569940476190476,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,specificity,0.8387096774193549,0.9764889393079977,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,f1,0.6395474137931034,0.9328124999999999,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,mcc,0.49726415566605214,0.9074538835955157,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,roc_auc,0.8184886014523112,0.9825968992248062,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.7129588410478639,0.9599390163016808,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,brier_score,0.05198391358066486,0.16215517617371927,50
+hungarian,Drop-one: ExtraTrees,RO+TL,correlation,median,rmse_probability,0.22796198509387192,0.40250912976734204,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,accuracy,0.8275862068965517,0.9655172413793104,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,precision,0.7449162679425837,1.0,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,recall_sensitivity,0.6554347826086957,0.9411764705882353,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,specificity,0.8756410256410256,1.0,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,f1,0.7247222222222222,0.9437091503267974,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,mcc,0.623631069875125,0.9213502025044872,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,roc_auc,0.8875328947368422,0.992874630968136,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.8346334976298211,0.9890513294177087,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,brier_score,0.041710766669688766,0.12840550900661823,50
+hungarian,Drop-one: CatBoost,RO+TL,correlation,median,rmse_probability,0.20412852874610452,0.35832261408272,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,accuracy,0.7931034482758621,0.944396551724138,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,precision,0.6741666666666666,0.9459752321981424,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,recall_sensitivity,0.5929545454545455,0.9072916666666666,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,specificity,0.8226214574898786,0.9760598141695702,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,f1,0.6816069428891377,0.878875,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,mcc,0.5316234211887761,0.8442708080473829,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,roc_auc,0.924956983805668,0.984910717829642,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.8717993740463708,0.9767007596448385,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,brier_score,0.04955050829664741,0.09993976760030089,50
+hungarian,Drop-one: LightGBM,RO+TL,correlation,median,rmse_probability,0.22258884102387677,0.3161321205336622,50
+hungarian,XGBoost,RO+TL,correlation,median,accuracy,0.8008620689655173,0.9482758620689655,50
+hungarian,XGBoost,RO+TL,correlation,median,precision,0.6467864923747277,0.9592173913043478,50
+hungarian,XGBoost,RO+TL,correlation,median,recall_sensitivity,0.6666666666666666,0.9611923076923077,50
+hungarian,XGBoost,RO+TL,correlation,median,specificity,0.8508231707317073,0.9776643690349947,50
+hungarian,XGBoost,RO+TL,correlation,median,f1,0.6727891156462584,0.9387140902872777,50
+hungarian,XGBoost,RO+TL,correlation,median,mcc,0.5220165388657839,0.8944375739978443,50
+hungarian,XGBoost,RO+TL,correlation,median,roc_auc,0.8414170040485829,0.9858595142602495,50
+hungarian,XGBoost,RO+TL,correlation,median,pr_auc_average_precision,0.7976435594023893,0.9833428162931838,50
+hungarian,XGBoost,RO+TL,correlation,median,brier_score,0.052573006715842516,0.1398161052983774,50
+hungarian,XGBoost,RO+TL,correlation,median,rmse_probability,0.22927221326773475,0.37388165508728466,50
+hungarian,LogisticRegression,RO+TL,correlation,median,accuracy,0.7797413793103448,0.9482758620689655,50
+hungarian,LogisticRegression,RO+TL,correlation,median,precision,0.7142857142857143,1.0,50
+hungarian,LogisticRegression,RO+TL,correlation,median,recall_sensitivity,0.5810371517027864,0.9090909090909091,50
+hungarian,LogisticRegression,RO+TL,correlation,median,specificity,0.8391680743243243,1.0,50
+hungarian,LogisticRegression,RO+TL,correlation,median,f1,0.6713541666666666,0.9294668179239932,50
+hungarian,LogisticRegression,RO+TL,correlation,median,mcc,0.5516437047359769,0.8892659019204849,50
+hungarian,LogisticRegression,RO+TL,correlation,median,roc_auc,0.9166894096241922,0.9930698208041958,50
+hungarian,LogisticRegression,RO+TL,correlation,median,pr_auc_average_precision,0.8664539031187135,0.9917749403446895,50
+hungarian,LogisticRegression,RO+TL,correlation,median,brier_score,0.0479890634090645,0.13078141950828187,50
+hungarian,LogisticRegression,RO+TL,correlation,median,rmse_probability,0.21906022679444825,0.3616279702759443,50
+hungarian,SVM,RO+TL,correlation,median,accuracy,0.7413793103448276,0.896551724137931,50
+hungarian,SVM,RO+TL,correlation,median,precision,0.645242914979757,0.9473684210526315,50
+hungarian,SVM,RO+TL,correlation,median,recall_sensitivity,0.4467171717171717,0.8432692307692308,50
+hungarian,SVM,RO+TL,correlation,median,specificity,0.8409090909090909,0.9764653110047847,50
+hungarian,SVM,RO+TL,correlation,median,f1,0.5714285714285714,0.8555357142857143,50
+hungarian,SVM,RO+TL,correlation,median,mcc,0.4322529938021401,0.783153449076335,50
+hungarian,SVM,RO+TL,correlation,median,roc_auc,0.8842030423280423,0.9839330663615561,50
+hungarian,SVM,RO+TL,correlation,median,pr_auc_average_precision,0.8070727216408807,0.973047315547659,50
+hungarian,SVM,RO+TL,correlation,median,brier_score,0.07612810760736738,0.15731533308607382,50
+hungarian,SVM,RO+TL,correlation,median,rmse_probability,0.27591163914155414,0.39662993035390515,50
+hungarian,ExtraTrees,none,correlation,median,accuracy,0.7797413793103448,0.944396551724138,50
+hungarian,ExtraTrees,none,correlation,median,precision,0.7526785714285714,1.0,50
+hungarian,ExtraTrees,none,correlation,median,recall_sensitivity,0.5741071428571428,0.9036904761904762,50
+hungarian,ExtraTrees,none,correlation,median,specificity,0.8488257575757576,1.0,50
+hungarian,ExtraTrees,none,correlation,median,f1,0.6371428571428571,0.918956043956044,50
+hungarian,ExtraTrees,none,correlation,median,mcc,0.49302738407342517,0.8794612630642809,50
+hungarian,ExtraTrees,none,correlation,median,roc_auc,0.9230694980694981,0.9901345693779905,50
+hungarian,ExtraTrees,none,correlation,median,pr_auc_average_precision,0.8708547916783275,0.9865080128205129,50
+hungarian,ExtraTrees,none,correlation,median,brier_score,0.05023563218390806,0.11986438697318007,50
+hungarian,ExtraTrees,none,correlation,median,rmse_probability,0.2241330566661035,0.34620826234978563,50
+hungarian,CatBoost,none,correlation,median,accuracy,0.7797413793103448,0.9310344827586207,50
+hungarian,CatBoost,none,correlation,median,precision,0.7647058823529411,1.0,50
+hungarian,CatBoost,none,correlation,median,recall_sensitivity,0.525952380952381,0.8857638888888888,50
+hungarian,CatBoost,none,correlation,median,specificity,0.8871042471042471,1.0,50
+hungarian,CatBoost,none,correlation,median,f1,0.6474165341812401,0.9076086956521738,50
+hungarian,CatBoost,none,correlation,median,mcc,0.49024743442392665,0.8566092759591317,50
+hungarian,CatBoost,none,correlation,median,roc_auc,0.8890775493101074,0.9842163784640943,50
+hungarian,CatBoost,none,correlation,median,pr_auc_average_precision,0.8799007258817654,0.9744488852029614,50
+hungarian,CatBoost,none,correlation,median,brier_score,0.048958231611200734,0.14040832346989796,50
+hungarian,CatBoost,none,correlation,median,rmse_probability,0.22113689098890837,0.3745763199976686,50
+hungarian,LightGBM,none,correlation,median,accuracy,0.7586206896551724,0.9137931034482759,50
+hungarian,LightGBM,none,correlation,median,precision,0.7013235294117647,1.0,50
+hungarian,LightGBM,none,correlation,median,recall_sensitivity,0.47368421052631576,0.8385,50
+hungarian,LightGBM,none,correlation,median,specificity,0.871875,1.0,50
+hungarian,LightGBM,none,correlation,median,f1,0.6046551724137931,0.8742788461538461,50
+hungarian,LightGBM,none,correlation,median,mcc,0.49913519114522004,0.8233531310380994,50
+hungarian,LightGBM,none,correlation,median,roc_auc,0.8646007500228665,0.9817458491800597,50
+hungarian,LightGBM,none,correlation,median,pr_auc_average_precision,0.8394422591216663,0.9735254745925096,50
+hungarian,LightGBM,none,correlation,median,brier_score,0.06376049730341692,0.15546782399320003,50
+hungarian,LightGBM,none,correlation,median,rmse_probability,0.25250841028045135,0.3942197981761691,50
+hungarian,Stacking (XGB meta),none,correlation,median,accuracy,0.7068965517241379,0.9137931034482759,50
+hungarian,Stacking (XGB meta),none,correlation,median,precision,0.6724358974358974,1.0,50
+hungarian,Stacking (XGB meta),none,correlation,median,recall_sensitivity,0.42105263157894735,0.8203781512605042,50
+hungarian,Stacking (XGB meta),none,correlation,median,specificity,0.8565853658536585,1.0,50
+hungarian,Stacking (XGB meta),none,correlation,median,f1,0.5309103260869565,0.8555357142857143,50
+hungarian,Stacking (XGB meta),none,correlation,median,mcc,0.4050958790581946,0.7972387846582234,50
+hungarian,Stacking (XGB meta),none,correlation,median,roc_auc,0.8904026442307693,0.9872388302486986,50
+hungarian,Stacking (XGB meta),none,correlation,median,pr_auc_average_precision,0.8263031941866709,0.9745630248596479,50
+hungarian,Stacking (XGB meta),none,correlation,median,brier_score,0.05271187240736273,0.16359822141210248,50
+hungarian,Stacking (XGB meta),none,correlation,median,rmse_probability,0.22954251205192752,0.4044356562807919,50
+hungarian,ExtraTrees,RO,correlation,median,accuracy,0.8275862068965517,0.9655172413793104,50
+hungarian,ExtraTrees,RO,correlation,median,precision,0.7857142857142857,1.0,50
+hungarian,ExtraTrees,RO,correlation,median,recall_sensitivity,0.5933823529411765,0.9398214285714285,50
+hungarian,ExtraTrees,RO,correlation,median,specificity,0.8763167013167014,1.0,50
+hungarian,ExtraTrees,RO,correlation,median,f1,0.6924899193548387,0.94875,50
+hungarian,ExtraTrees,RO,correlation,median,mcc,0.6090459028592003,0.9234281156424504,50
+hungarian,ExtraTrees,RO,correlation,median,roc_auc,0.9195596590909092,0.9899835526315789,50
+hungarian,ExtraTrees,RO,correlation,median,pr_auc_average_precision,0.8605202048589842,0.9861503652293125,50
+hungarian,ExtraTrees,RO,correlation,median,brier_score,0.04730906130268199,0.11200028735632186,50
+hungarian,ExtraTrees,RO,correlation,median,rmse_probability,0.21750550972108382,0.3346643892838079,50
+hungarian,CatBoost,RO,correlation,median,accuracy,0.7491379310344828,0.9271551724137931,50
+hungarian,CatBoost,RO,correlation,median,precision,0.6706140350877193,1.0,50
+hungarian,CatBoost,RO,correlation,median,recall_sensitivity,0.5290485829959514,0.8857638888888888,50
+hungarian,CatBoost,RO,correlation,median,specificity,0.8378378378378378,1.0,50
+hungarian,CatBoost,RO,correlation,median,f1,0.5884469696969697,0.8874183006535947,50
+hungarian,CatBoost,RO,correlation,median,mcc,0.43406880320713837,0.8333361102558183,50
+hungarian,CatBoost,RO,correlation,median,roc_auc,0.8517206477732794,0.981452288573999,50
+hungarian,CatBoost,RO,correlation,median,pr_auc_average_precision,0.8361327097289195,0.9694218249648675,50
+hungarian,CatBoost,RO,correlation,median,brier_score,0.05429445977539838,0.1321254859942214,50
+hungarian,CatBoost,RO,correlation,median,rmse_probability,0.23300526006929756,0.3634906958176511,50
+hungarian,LightGBM,RO,correlation,median,accuracy,0.7931034482758621,0.9482758620689655,50
+hungarian,LightGBM,RO,correlation,median,precision,0.7205,0.9574810606060606,50
+hungarian,LightGBM,RO,correlation,median,recall_sensitivity,0.6547360248447205,0.9437091503267974,50
+hungarian,LightGBM,RO,correlation,median,specificity,0.8285714285714286,0.975922619047619,50
+hungarian,LightGBM,RO,correlation,median,f1,0.7233585858585858,0.9375510204081633,50
+hungarian,LightGBM,RO,correlation,median,mcc,0.5737317525964032,0.8962179592160628,50
+hungarian,LightGBM,RO,correlation,median,roc_auc,0.8630027173913043,0.9827097334440836,50
+hungarian,LightGBM,RO,correlation,median,pr_auc_average_precision,0.8435973835106222,0.9731386374963666,50
+hungarian,LightGBM,RO,correlation,median,brier_score,0.054361532585921545,0.14951685250454125,50
+hungarian,LightGBM,RO,correlation,median,rmse_probability,0.23299895182726776,0.38662854192433355,50
+hungarian,Stacking (XGB meta),RO,correlation,median,accuracy,0.8103448275862069,0.9616379310344828,50
+hungarian,Stacking (XGB meta),RO,correlation,median,precision,0.6964488636363636,1.0,50
+hungarian,Stacking (XGB meta),RO,correlation,median,recall_sensitivity,0.5870833333333334,0.9558662280701754,50
+hungarian,Stacking (XGB meta),RO,correlation,median,specificity,0.8850332594235033,1.0,50
+hungarian,Stacking (XGB meta),RO,correlation,median,f1,0.6889285714285714,0.9412105263157894,50
+hungarian,Stacking (XGB meta),RO,correlation,median,mcc,0.5805350417875003,0.9114392039362859,50
+hungarian,Stacking (XGB meta),RO,correlation,median,roc_auc,0.9221115596115597,0.9931582022343821,50
+hungarian,Stacking (XGB meta),RO,correlation,median,pr_auc_average_precision,0.8394424216278512,0.9899878221778221,50
+hungarian,Stacking (XGB meta),RO,correlation,median,brier_score,0.0423439432234577,0.11625567250733017,50
+hungarian,Stacking (XGB meta),RO,correlation,median,rmse_probability,0.2057431838990862,0.3409577160928858,50
+hungarian,ExtraTrees,TL,correlation,median,accuracy,0.7969827586206897,0.9616379310344828,50
+hungarian,ExtraTrees,TL,correlation,median,precision,0.7711538461538462,1.0,50
+hungarian,ExtraTrees,TL,correlation,median,recall_sensitivity,0.6092391304347826,0.9411764705882353,50
+hungarian,ExtraTrees,TL,correlation,median,specificity,0.8864285714285713,1.0,50
+hungarian,ExtraTrees,TL,correlation,median,f1,0.6899825783972126,0.9404605263157894,50
+hungarian,ExtraTrees,TL,correlation,median,mcc,0.5452365461316729,0.9141691466335896,50
+hungarian,ExtraTrees,TL,correlation,median,roc_auc,0.9013826284756518,0.9925918409725892,50
+hungarian,ExtraTrees,TL,correlation,median,pr_auc_average_precision,0.8670677845863267,0.9867227766106443,50
+hungarian,ExtraTrees,TL,correlation,median,brier_score,0.03399952107279694,0.12222726053639846,50
+hungarian,ExtraTrees,TL,correlation,median,rmse_probability,0.18397197699325765,0.3495625112087135,50
+hungarian,CatBoost,TL,correlation,median,accuracy,0.7969827586206897,0.9616379310344828,50
+hungarian,CatBoost,TL,correlation,median,precision,0.7795634920634921,1.0,50
+hungarian,CatBoost,TL,correlation,median,recall_sensitivity,0.5250700280112045,0.9897727272727272,50
+hungarian,CatBoost,TL,correlation,median,specificity,0.8889285714285714,1.0,50
+hungarian,CatBoost,TL,correlation,median,f1,0.670952380952381,0.954,50
+hungarian,CatBoost,TL,correlation,median,mcc,0.57867554818232,0.9229969643052564,50
+hungarian,CatBoost,TL,correlation,median,roc_auc,0.8973607010371717,0.9927859506493746,50
+hungarian,CatBoost,TL,correlation,median,pr_auc_average_precision,0.849781136466637,0.9884456699346404,50
+hungarian,CatBoost,TL,correlation,median,brier_score,0.04079680360017913,0.15319746244532131,50
+hungarian,CatBoost,TL,correlation,median,rmse_probability,0.20185006318354357,0.39139970562507514,50
+hungarian,LightGBM,TL,correlation,median,accuracy,0.7280172413793103,0.9137931034482759,50
+hungarian,LightGBM,TL,correlation,median,precision,0.5688920454545454,0.951845238095238,50
+hungarian,LightGBM,TL,correlation,median,recall_sensitivity,0.5059210526315789,0.8888888888888888,50
+hungarian,LightGBM,TL,correlation,median,specificity,0.8149048625792812,0.9742071524966261,50
+hungarian,LightGBM,TL,correlation,median,f1,0.5533724340175953,0.8888888888888888,50
+hungarian,LightGBM,TL,correlation,median,mcc,0.3741637051754256,0.8223430149999684,50
+hungarian,LightGBM,TL,correlation,median,roc_auc,0.8204571524966262,0.9676709401709401,50
+hungarian,LightGBM,TL,correlation,median,pr_auc_average_precision,0.7538471701328741,0.9625051169043218,50
+hungarian,LightGBM,TL,correlation,median,brier_score,0.06909869243522222,0.17817122163527402,50
+hungarian,LightGBM,TL,correlation,median,rmse_probability,0.26286606138426827,0.42208217178792545,50
+hungarian,Stacking (XGB meta),TL,correlation,median,accuracy,0.7413793103448276,0.9271551724137931,50
+hungarian,Stacking (XGB meta),TL,correlation,median,precision,0.7,1.0,50
+hungarian,Stacking (XGB meta),TL,correlation,median,recall_sensitivity,0.43339285714285714,0.8890732265446224,50
+hungarian,Stacking (XGB meta),TL,correlation,median,specificity,0.8516071428571428,1.0,50
+hungarian,Stacking (XGB meta),TL,correlation,median,f1,0.5512987012987013,0.890982028241335,50
+hungarian,Stacking (XGB meta),TL,correlation,median,mcc,0.45079752825113617,0.8375365741685654,50
+hungarian,Stacking (XGB meta),TL,correlation,median,roc_auc,0.895045216362407,0.9876071117380023,50
+hungarian,Stacking (XGB meta),TL,correlation,median,pr_auc_average_precision,0.8099698599202155,0.9859874856462089,50
+hungarian,Stacking (XGB meta),TL,correlation,median,brier_score,0.06173723076533281,0.1419161280070562,50
+hungarian,Stacking (XGB meta),TL,correlation,median,rmse_probability,0.24842653684423288,0.3767165926011512,50
+hungarian,ExtraTrees,RO+TL,none,median,accuracy,0.8275862068965517,0.9482758620689655,50
+hungarian,ExtraTrees,RO+TL,none,median,precision,0.6741666666666666,1.0,50
+hungarian,ExtraTrees,RO+TL,none,median,recall_sensitivity,0.6034615384615385,0.9111801242236024,50
+hungarian,ExtraTrees,RO+TL,none,median,specificity,0.866860465116279,1.0,50
+hungarian,ExtraTrees,RO+TL,none,median,f1,0.6916360294117647,0.926829268292683,50
+hungarian,ExtraTrees,RO+TL,none,median,mcc,0.5764574142382464,0.8874973584950954,50
+hungarian,ExtraTrees,RO+TL,none,median,roc_auc,0.9153593117408907,0.9883586923389556,50
+hungarian,ExtraTrees,RO+TL,none,median,pr_auc_average_precision,0.8626401143052685,0.9859954810591101,50
+hungarian,ExtraTrees,RO+TL,none,median,brier_score,0.050713773946360154,0.11223992337164751,50
+hungarian,ExtraTrees,RO+TL,none,median,rmse_probability,0.22519457868621098,0.3350219818424075,50
+hungarian,CatBoost,RO+TL,none,median,accuracy,0.8448275862068966,0.9655172413793104,50
+hungarian,CatBoost,RO+TL,none,median,precision,0.7899671052631579,1.0,50
+hungarian,CatBoost,RO+TL,none,median,recall_sensitivity,0.7032142857142857,0.9560770750988142,50
+hungarian,CatBoost,RO+TL,none,median,specificity,0.879590017825312,1.0,50
+hungarian,CatBoost,RO+TL,none,median,f1,0.7734265734265735,0.9634932533733134,50
+hungarian,CatBoost,RO+TL,none,median,mcc,0.6548729414342565,0.9321221532091097,50
+hungarian,CatBoost,RO+TL,none,median,roc_auc,0.8484217171717171,0.9967281733560804,50
+hungarian,CatBoost,RO+TL,none,median,pr_auc_average_precision,0.8614680925224422,0.9936221988795518,50
+hungarian,CatBoost,RO+TL,none,median,brier_score,0.03876971457944198,0.11899420144265119,50
+hungarian,CatBoost,RO+TL,none,median,rmse_probability,0.19686654732224929,0.3449216774381266,50
+hungarian,LightGBM,RO+TL,none,median,accuracy,0.7931034482758621,0.9482758620689655,50
+hungarian,LightGBM,RO+TL,none,median,precision,0.6666666666666666,0.9579257246376812,50
+hungarian,LightGBM,RO+TL,none,median,recall_sensitivity,0.6272844827586207,0.9574810606060606,50
+hungarian,LightGBM,RO+TL,none,median,specificity,0.8244421906693712,0.9763517441860464,50
+hungarian,LightGBM,RO+TL,none,median,f1,0.670952380952381,0.9252926829268293,50
+hungarian,LightGBM,RO+TL,none,median,mcc,0.5504199170623236,0.8861511559566021,50
+hungarian,LightGBM,RO+TL,none,median,roc_auc,0.8658301712480473,0.9870415899889584,50
+hungarian,LightGBM,RO+TL,none,median,pr_auc_average_precision,0.8259007678691933,0.9784361041968459,50
+hungarian,LightGBM,RO+TL,none,median,brier_score,0.04832924218608313,0.1430880653478651,50
+hungarian,LightGBM,RO+TL,none,median,rmse_probability,0.21981525254370993,0.37826583940420616,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,accuracy,0.8275862068965517,0.9482758620689655,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,precision,0.8137784090909091,1.0,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,recall_sensitivity,0.5645089285714285,0.9025062656641604,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,specificity,0.9202871621621622,1.0,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,f1,0.6724358974358974,0.918918918918919,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,mcc,0.5940329855053395,0.8816790372501468,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,roc_auc,0.9548462566844919,0.9997159090909091,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,pr_auc_average_precision,0.9074239302364303,0.9995553359683794,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,brier_score,0.05009797523939614,0.10127919593255316,50
+hungarian,Stacking (XGB meta),RO+TL,none,median,rmse_probability,0.22382407187259457,0.3182395971186754,50
+hungarian,ExtraTrees,RO+TL,RFE,median,accuracy,0.7931034482758621,0.9137931034482759,50
+hungarian,ExtraTrees,RO+TL,RFE,median,precision,0.75,1.0,50
+hungarian,ExtraTrees,RO+TL,RFE,median,recall_sensitivity,0.5799342105263158,0.8846710526315789,50
+hungarian,ExtraTrees,RO+TL,RFE,median,specificity,0.8611607142857143,1.0,50
+hungarian,ExtraTrees,RO+TL,RFE,median,f1,0.6666666666666666,0.878875,50
+hungarian,ExtraTrees,RO+TL,RFE,median,mcc,0.5645427913050791,0.8137873942523516,50
+hungarian,ExtraTrees,RO+TL,RFE,median,roc_auc,0.8887719667719668,0.9769874148699118,50
+hungarian,ExtraTrees,RO+TL,RFE,median,pr_auc_average_precision,0.8343384971672139,0.9643482875877867,50
+hungarian,ExtraTrees,RO+TL,RFE,median,brier_score,0.06256337164750958,0.1389872796934866,50
+hungarian,ExtraTrees,RO+TL,RFE,median,rmse_probability,0.2501097237016113,0.3728099757193905,50
+hungarian,CatBoost,RO+TL,RFE,median,accuracy,0.7241379310344828,0.9232758620689655,50
+hungarian,CatBoost,RO+TL,RFE,median,precision,0.5990641711229947,0.9467105263157894,50
+hungarian,CatBoost,RO+TL,RFE,median,recall_sensitivity,0.5059210526315789,0.8988157894736842,50
+hungarian,CatBoost,RO+TL,RFE,median,specificity,0.7862785862785863,0.9760556915544676,50
+hungarian,CatBoost,RO+TL,RFE,median,f1,0.5698412698412698,0.8888888888888888,50
+hungarian,CatBoost,RO+TL,RFE,median,mcc,0.3682096312448266,0.8171391983747361,50
+hungarian,CatBoost,RO+TL,RFE,median,roc_auc,0.7932623919466025,0.9779915534027376,50
+hungarian,CatBoost,RO+TL,RFE,median,pr_auc_average_precision,0.7770197848725947,0.966453078406282,50
+hungarian,CatBoost,RO+TL,RFE,median,brier_score,0.06311654245744525,0.1674750715684019,50
+hungarian,CatBoost,RO+TL,RFE,median,rmse_probability,0.2511906655774674,0.4092359026702001,50
+hungarian,LightGBM,RO+TL,RFE,median,accuracy,0.7280172413793103,0.9137931034482759,50
+hungarian,LightGBM,RO+TL,RFE,median,precision,0.6666666666666666,0.9403492647058823,50
+hungarian,LightGBM,RO+TL,RFE,median,recall_sensitivity,0.4475789473684211,0.8,50
+hungarian,LightGBM,RO+TL,RFE,median,specificity,0.8064102564102563,0.975922619047619,50
+hungarian,LightGBM,RO+TL,RFE,median,f1,0.5586029411764706,0.8450757575757576,50
+hungarian,LightGBM,RO+TL,RFE,median,mcc,0.43169720451455423,0.7814519255376462,50
+hungarian,LightGBM,RO+TL,RFE,median,roc_auc,0.8284507575757577,0.9853874269005848,50
+hungarian,LightGBM,RO+TL,RFE,median,pr_auc_average_precision,0.7766219015471478,0.9685410750996885,50
+hungarian,LightGBM,RO+TL,RFE,median,brier_score,0.06025079939547694,0.18098179413369345,50
+hungarian,LightGBM,RO+TL,RFE,median,rmse_probability,0.24545651333724855,0.42539221010795253,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,accuracy,0.7625,0.9137931034482759,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,precision,0.6700757575757575,0.9403492647058823,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,recall_sensitivity,0.5125,0.8504926108374383,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,specificity,0.8108108108108109,0.9742071524966261,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,f1,0.610945945945946,0.8571428571428571,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,mcc,0.4808110611121344,0.789868669995615,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,roc_auc,0.8656382722007722,0.9695396301395581,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,pr_auc_average_precision,0.7862017696894052,0.9641869953701439,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,brier_score,0.0714759350115901,0.14543757053014555,50
+hungarian,Stacking (XGB meta),RO+TL,RFE,median,rmse_probability,0.2673369832268221,0.38136244354245813,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,accuracy,0.8353448275862069,0.9827586206896551,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,precision,0.8461538461538461,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,recall_sensitivity,0.6120726495726496,0.9428819444444444,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,specificity,0.9143099547511312,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,f1,0.7343260188087775,0.9705990783410138,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,mcc,0.6516812230537559,0.9592301962849943,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,roc_auc,0.9196052631578948,0.994797149122807,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,pr_auc_average_precision,0.874830273707562,0.989811951919553,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,brier_score,0.04062806513409962,0.1120807662835249,50
+hungarian,ExtraTrees,RO+TL,correlation,KNN,rmse_probability,0.20156228422090977,0.33478315212347065,50
+hungarian,CatBoost,RO+TL,correlation,KNN,accuracy,0.8103448275862069,0.9482758620689655,50
+hungarian,CatBoost,RO+TL,correlation,KNN,precision,0.7448849104859334,1.0,50
+hungarian,CatBoost,RO+TL,correlation,KNN,recall_sensitivity,0.6431818181818182,0.9364898989898989,50
+hungarian,CatBoost,RO+TL,correlation,KNN,specificity,0.8733682983682983,1.0,50
+hungarian,CatBoost,RO+TL,correlation,KNN,f1,0.7328626444159179,0.9266260162601626,50
+hungarian,CatBoost,RO+TL,correlation,KNN,mcc,0.5987239775227288,0.8875642965371606,50
+hungarian,CatBoost,RO+TL,correlation,KNN,roc_auc,0.8582494840041279,0.9951060606060605,50
+hungarian,CatBoost,RO+TL,correlation,KNN,pr_auc_average_precision,0.8417448604145857,0.9936573426573427,50
+hungarian,CatBoost,RO+TL,correlation,KNN,brier_score,0.048924582251357554,0.1258833223562875,50
+hungarian,CatBoost,RO+TL,correlation,KNN,rmse_probability,0.22111646557433776,0.3547644894309103,50
+hungarian,LightGBM,RO+TL,correlation,KNN,accuracy,0.7931034482758621,0.9482758620689655,50
+hungarian,LightGBM,RO+TL,correlation,KNN,precision,0.6741666666666666,0.95,50
+hungarian,LightGBM,RO+TL,correlation,KNN,recall_sensitivity,0.6696666666666666,0.9576923076923077,50
+hungarian,LightGBM,RO+TL,correlation,KNN,specificity,0.826875,0.9760598141695702,50
+hungarian,LightGBM,RO+TL,correlation,KNN,f1,0.6909774436090226,0.9159357470678225,50
+hungarian,LightGBM,RO+TL,correlation,KNN,mcc,0.5423099593617919,0.878786530438435,50
+hungarian,LightGBM,RO+TL,correlation,KNN,roc_auc,0.8570307108350587,0.9868366643310756,50
+hungarian,LightGBM,RO+TL,correlation,KNN,pr_auc_average_precision,0.823581218163852,0.972691365493139,50
+hungarian,LightGBM,RO+TL,correlation,KNN,brier_score,0.050720221067727035,0.14561971129823442,50
+hungarian,LightGBM,RO+TL,correlation,KNN,rmse_probability,0.22520721731985313,0.3815800147596211,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,accuracy,0.7931034482758621,0.944396551724138,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,precision,0.7064338235294119,1.0,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,recall_sensitivity,0.5752100840336134,0.9036904761904762,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,specificity,0.80125,1.0,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,f1,0.65,0.8992241379310345,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,mcc,0.5244562808412305,0.8602757934031127,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,roc_auc,0.8652462121212121,0.9774915514112271,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,pr_auc_average_precision,0.8202733767434578,0.9694508620034936,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,brier_score,0.05699195320605058,0.14045647913717343,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,KNN,rmse_probability,0.2385169621650046,0.3747453941856598,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,accuracy,0.8314655172413793,0.9827586206896551,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,precision,0.8215909090909091,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,recall_sensitivity,0.6225113122171946,0.955054347826087,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,specificity,0.9138544891640866,1.0,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,f1,0.7323863636363637,0.9696969696969697,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,mcc,0.6632004351389031,0.9585236079527729,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,roc_auc,0.9152685996435996,0.9910790513833992,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,pr_auc_average_precision,0.8641998222338337,0.9890806987810443,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,brier_score,0.045523544061302684,0.10739241379310346,50
+hungarian,ExtraTrees,RO+TL,correlation,MICE,rmse_probability,0.21331254897648788,0.32770424645888874,50
+hungarian,CatBoost,RO+TL,correlation,MICE,accuracy,0.7797413793103448,0.944396551724138,50
+hungarian,CatBoost,RO+TL,correlation,MICE,precision,0.6773809523809523,1.0,50
+hungarian,CatBoost,RO+TL,correlation,MICE,recall_sensitivity,0.5893103448275862,0.9101086956521739,50
+hungarian,CatBoost,RO+TL,correlation,MICE,specificity,0.8470192307692308,1.0,50
+hungarian,CatBoost,RO+TL,correlation,MICE,f1,0.6666666666666666,0.9216346153846154,50
+hungarian,CatBoost,RO+TL,correlation,MICE,mcc,0.5279693469004345,0.8852126668330688,50
+hungarian,CatBoost,RO+TL,correlation,MICE,roc_auc,0.8793092105263157,0.9881047345767575,50
+hungarian,CatBoost,RO+TL,correlation,MICE,pr_auc_average_precision,0.8190871804441011,0.983232511954696,50
+hungarian,CatBoost,RO+TL,correlation,MICE,brier_score,0.04067263878104295,0.13865857662981793,50
+hungarian,CatBoost,RO+TL,correlation,MICE,rmse_probability,0.20154340742521032,0.37236781554584264,50
+hungarian,LightGBM,RO+TL,correlation,MICE,accuracy,0.8314655172413793,0.9482758620689655,50
+hungarian,LightGBM,RO+TL,correlation,MICE,precision,0.7415760869565217,0.9909999999999999,50
+hungarian,LightGBM,RO+TL,correlation,MICE,recall_sensitivity,0.7294258373205742,0.9897727272727272,50
+hungarian,LightGBM,RO+TL,correlation,MICE,specificity,0.8495192307692307,0.994642857142857,50
+hungarian,LightGBM,RO+TL,correlation,MICE,f1,0.7603501228501229,0.9406362545018007,50
+hungarian,LightGBM,RO+TL,correlation,MICE,mcc,0.6360035645387273,0.8987347416632794,50
+hungarian,LightGBM,RO+TL,correlation,MICE,roc_auc,0.849493927125506,0.9879644502141642,50
+hungarian,LightGBM,RO+TL,correlation,MICE,pr_auc_average_precision,0.8517121418768995,0.9776685239249222,50
+hungarian,LightGBM,RO+TL,correlation,MICE,brier_score,0.046597419767202795,0.1322378837132552,50
+hungarian,LightGBM,RO+TL,correlation,MICE,rmse_probability,0.21554322440738127,0.36359985872071326,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,accuracy,0.7586206896551724,0.9137931034482759,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,precision,0.6741666666666666,0.9897727272727272,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,recall_sensitivity,0.46717105263157893,0.8583181818181818,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,specificity,0.8367424242424243,0.9947674418604651,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,f1,0.5743990384615385,0.8901141670991177,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,mcc,0.4360626322188596,0.8243140808961577,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,roc_auc,0.883099006256901,0.9896243686868686,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,pr_auc_average_precision,0.8412892098922341,0.9810699324432877,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,brier_score,0.05041424475792516,0.12441270963917563,50
+hungarian,Stacking (XGB meta),RO+TL,correlation,MICE,rmse_probability,0.2244781367265899,0.3526893685975285,50
+switzerland,ExtraTrees,RO+TL,correlation,median,accuracy,0.604,0.92,45
+switzerland,ExtraTrees,RO+TL,correlation,median,precision,0.7511904761904762,0.9583333333333334,45
+switzerland,ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.7402173913043478,1.0,45
+switzerland,ExtraTrees,RO+TL,correlation,median,specificity,0.0,0.0,45
+switzerland,ExtraTrees,RO+TL,correlation,median,f1,0.7530487804878049,0.9583333333333334,45
+switzerland,ExtraTrees,RO+TL,correlation,median,mcc,-0.24255195123818693,0.0,45
+switzerland,ExtraTrees,RO+TL,correlation,median,roc_auc,0.3701086956521739,0.5,45
+switzerland,ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.7615660173160174,0.9584027777777778,45
+switzerland,ExtraTrees,RO+TL,correlation,median,brier_score,0.05819038708536696,0.32132511186545326,45
+switzerland,ExtraTrees,RO+TL,correlation,median,rmse_probability,0.24095493966588566,0.5668221597024995,45
+switzerland,CatBoost,RO+TL,correlation,median,accuracy,0.6890000000000001,0.951,50
+switzerland,CatBoost,RO+TL,correlation,median,precision,0.7749505928853755,0.959625,50
+switzerland,CatBoost,RO+TL,correlation,median,recall_sensitivity,0.8114718614718615,1.0,50
+switzerland,CatBoost,RO+TL,correlation,median,specificity,0.0,0.0,50
+switzerland,CatBoost,RO+TL,correlation,median,f1,0.8157530454042082,0.9748086734693877,50
+switzerland,CatBoost,RO+TL,correlation,median,mcc,-0.1793558916446164,0.0,50
+switzerland,CatBoost,RO+TL,correlation,median,roc_auc,0.0,0.865625,50
+switzerland,CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.7201807621475297,0.9943594916556873,50
+switzerland,CatBoost,RO+TL,correlation,median,brier_score,0.04265911957921593,0.2709128504541936,50
+switzerland,CatBoost,RO+TL,correlation,median,rmse_probability,0.2062727278210759,0.5201562384025307,50
+switzerland,LightGBM,RO+TL,correlation,median,accuracy,0.682,0.96,42
+switzerland,LightGBM,RO+TL,correlation,median,precision,0.7734090909090909,0.96,42
+switzerland,LightGBM,RO+TL,correlation,median,recall_sensitivity,0.8504891304347826,1.0,42
+switzerland,LightGBM,RO+TL,correlation,median,specificity,0.0,0.0,42
+switzerland,LightGBM,RO+TL,correlation,median,f1,0.8108766233766234,0.9795918367346939,42
+switzerland,LightGBM,RO+TL,correlation,median,mcc,-0.18323875281771304,0.0,42
+switzerland,LightGBM,RO+TL,correlation,median,roc_auc,0.12513586956521738,0.5647774327122153,42
+switzerland,LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.7374803354721741,0.9764273124124614,42
+switzerland,LightGBM,RO+TL,correlation,median,brier_score,0.04376582184798403,0.31705994152788336,42
+switzerland,LightGBM,RO+TL,correlation,median,rmse_probability,0.20920282466166998,0.5629569231241801,42
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,accuracy,0.84,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,precision,0.84,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,recall_sensitivity,1.0,1.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,specificity,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,f1,0.9130434782608695,0.9795918367346939,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,mcc,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,roc_auc,0.29583333333333334,0.948447204968944,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,pr_auc_average_precision,0.8395779627432416,0.9948605072463768,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,brier_score,0.039104595877834936,0.1636955389737646,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,median,rmse_probability,0.19774858898627387,0.4045796480477362,45
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,accuracy,0.774,0.96,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,precision,0.774,0.96,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,recall_sensitivity,1.0,1.0,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,specificity,0.0,0.0,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,f1,0.8722826086956522,0.9795918367346939,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,mcc,0.0,0.0,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,roc_auc,0.225,0.8912828947368421,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,pr_auc_average_precision,0.840345756739084,0.9941602643280633,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,brier_score,0.03942631205271332,0.2220458020074405,48
+switzerland,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,rmse_probability,0.19856057296519408,0.470173553373377,48
+switzerland,Soft voting,RO+TL,correlation,median,accuracy,0.76,0.96,42
+switzerland,Soft voting,RO+TL,correlation,median,precision,0.8260869565217391,0.96,42
+switzerland,Soft voting,RO+TL,correlation,median,recall_sensitivity,0.875,1.0,42
+switzerland,Soft voting,RO+TL,correlation,median,specificity,0.0,0.0,42
+switzerland,Soft voting,RO+TL,correlation,median,f1,0.8636363636363636,0.9795918367346939,42
+switzerland,Soft voting,RO+TL,correlation,median,mcc,-0.12869789041755736,0.0,42
+switzerland,Soft voting,RO+TL,correlation,median,roc_auc,0.0,0.8331521739130435,42
+switzerland,Soft voting,RO+TL,correlation,median,pr_auc_average_precision,0.743161577098077,0.9930531567617165,42
+switzerland,Soft voting,RO+TL,correlation,median,brier_score,0.04024845958837484,0.23353652761555188,42
+switzerland,Soft voting,RO+TL,correlation,median,rmse_probability,0.20058650302191453,0.48325575969459417,42
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,accuracy,0.8,0.96,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,precision,0.8,0.96,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,recall_sensitivity,1.0,1.0,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,specificity,0.0,0.0,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,f1,0.8888888888888888,0.9795918367346939,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,mcc,0.0,0.0,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,roc_auc,0.34782608695652173,0.9166666666666666,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.8756332556332556,0.995,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,brier_score,0.03954026688001875,0.19598793029606212,41
+switzerland,Drop-one: ExtraTrees,RO+TL,correlation,median,rmse_probability,0.19884734567003592,0.4427052408725947,41
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,accuracy,0.763,0.96,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,precision,0.763,0.96,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,recall_sensitivity,1.0,1.0,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,specificity,0.0,0.0,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,f1,0.865530303030303,0.9795918367346939,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,mcc,0.0,0.0,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,roc_auc,0.06657608695652173,0.801086956521739,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.741642361759197,0.9868187253170806,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,brier_score,0.03953108622622873,0.22918807750871845,44
+switzerland,Drop-one: CatBoost,RO+TL,correlation,median,rmse_probability,0.1988242545915454,0.47862116794745974,44
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,accuracy,0.758,0.96,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,precision,0.758,0.96,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,recall_sensitivity,1.0,1.0,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,specificity,0.0,0.0,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,f1,0.8623150105708245,0.9795918367346939,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,mcc,0.0,0.0,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,roc_auc,0.3174901185770751,0.4583333333333333,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.7194179894179894,0.9568115942028986,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,brier_score,0.039733645031034596,0.24025405939373765,39
+switzerland,Drop-one: LightGBM,RO+TL,correlation,median,rmse_probability,0.1993328961405673,0.49008540965952113,39
+switzerland,XGBoost,RO+TL,correlation,median,accuracy,0.72,0.92,45
+switzerland,XGBoost,RO+TL,correlation,median,precision,0.7951086956521739,0.9583333333333334,45
+switzerland,XGBoost,RO+TL,correlation,median,recall_sensitivity,0.7943181818181818,1.0,45
+switzerland,XGBoost,RO+TL,correlation,median,specificity,0.0,0.0,45
+switzerland,XGBoost,RO+TL,correlation,median,f1,0.8372093023255814,0.9583333333333334,45
+switzerland,XGBoost,RO+TL,correlation,median,mcc,-0.15979232914005817,0.0,45
+switzerland,XGBoost,RO+TL,correlation,median,roc_auc,0.0,0.7708333333333333,45
+switzerland,XGBoost,RO+TL,correlation,median,pr_auc_average_precision,0.7438019621464147,0.9888921630905325,45
+switzerland,XGBoost,RO+TL,correlation,median,brier_score,0.06524351758632894,0.23138003683538522,45
+switzerland,XGBoost,RO+TL,correlation,median,rmse_probability,0.25542614445225525,0.48101971751464,45
+switzerland,LogisticRegression,RO+TL,correlation,median,accuracy,0.684,0.92,45
+switzerland,LogisticRegression,RO+TL,correlation,median,precision,0.782608695652174,0.9583333333333334,45
+switzerland,LogisticRegression,RO+TL,correlation,median,recall_sensitivity,0.8189723320158103,1.0,45
+switzerland,LogisticRegression,RO+TL,correlation,median,specificity,0.0,0.0,45
+switzerland,LogisticRegression,RO+TL,correlation,median,f1,0.8122923588039868,0.9583333333333334,45
+switzerland,LogisticRegression,RO+TL,correlation,median,mcc,-0.16525586698035663,0.0,45
+switzerland,LogisticRegression,RO+TL,correlation,median,roc_auc,0.00416666666666667,0.7793478260869565,45
+switzerland,LogisticRegression,RO+TL,correlation,median,pr_auc_average_precision,0.7454662685642843,0.9887981366459628,45
+switzerland,LogisticRegression,RO+TL,correlation,median,brier_score,0.06325718346922445,0.2564778032383574,45
+switzerland,LogisticRegression,RO+TL,correlation,median,rmse_probability,0.2514584297342313,0.5063975280385732,45
+switzerland,SVM,RO+TL,correlation,median,accuracy,0.72,0.92,46
+switzerland,SVM,RO+TL,correlation,median,precision,0.7615909090909091,0.9583333333333334,46
+switzerland,SVM,RO+TL,correlation,median,recall_sensitivity,0.7916666666666666,1.0,46
+switzerland,SVM,RO+TL,correlation,median,specificity,0.0,0.0,46
+switzerland,SVM,RO+TL,correlation,median,f1,0.8372093023255814,0.9583333333333334,46
+switzerland,SVM,RO+TL,correlation,median,mcc,-0.1594492632238037,0.0,46
+switzerland,SVM,RO+TL,correlation,median,roc_auc,0.0,0.9010416666666666,46
+switzerland,SVM,RO+TL,correlation,median,pr_auc_average_precision,0.6807325550997791,0.9946183300395257,46
+switzerland,SVM,RO+TL,correlation,median,brier_score,0.05180888202810094,0.2451670601750269,46
+switzerland,SVM,RO+TL,correlation,median,rmse_probability,0.22761564539303336,0.49513822126039136,46
+switzerland,ExtraTrees,none,correlation,median,accuracy,0.76,0.96,38
+switzerland,ExtraTrees,none,correlation,median,precision,0.8211304347826087,0.96,38
+switzerland,ExtraTrees,none,correlation,median,recall_sensitivity,0.8691205533596837,1.0,38
+switzerland,ExtraTrees,none,correlation,median,specificity,0.0,0.0,38
+switzerland,ExtraTrees,none,correlation,median,f1,0.8636363636363636,0.9795918367346939,38
+switzerland,ExtraTrees,none,correlation,median,mcc,-0.12927282136351329,0.0,38
+switzerland,ExtraTrees,none,correlation,median,roc_auc,0.2135551948051948,0.38673418972332013,38
+switzerland,ExtraTrees,none,correlation,median,pr_auc_average_precision,0.7478269806485054,0.9474476271342333,38
+switzerland,ExtraTrees,none,correlation,median,brier_score,0.04000633580246914,0.20216054243209855,38
+switzerland,ExtraTrees,none,correlation,median,rmse_probability,0.20001583887557245,0.44947528686338145,38
+switzerland,CatBoost,none,correlation,median,accuracy,0.8,0.96,43
+switzerland,CatBoost,none,correlation,median,precision,0.802,0.96,43
+switzerland,CatBoost,none,correlation,median,recall_sensitivity,0.8710869565217391,1.0,43
+switzerland,CatBoost,none,correlation,median,specificity,0.0,0.0,43
+switzerland,CatBoost,none,correlation,median,f1,0.8888888888888888,0.9795918367346939,43
+switzerland,CatBoost,none,correlation,median,mcc,-0.10889310129609417,0.0,43
+switzerland,CatBoost,none,correlation,median,roc_auc,0.04547101449275363,0.7916666666666666,43
+switzerland,CatBoost,none,correlation,median,pr_auc_average_precision,0.7520658993353093,0.9909977492314451,43
+switzerland,CatBoost,none,correlation,median,brier_score,0.04097661180741228,0.1965049381908811,43
+switzerland,CatBoost,none,correlation,median,rmse_probability,0.20242680604952445,0.44325499011824215,43
+switzerland,LightGBM,none,correlation,median,accuracy,0.799,0.96,40
+switzerland,LightGBM,none,correlation,median,precision,0.799,0.96,40
+switzerland,LightGBM,none,correlation,median,recall_sensitivity,1.0,1.0,40
+switzerland,LightGBM,none,correlation,median,specificity,0.0,0.0,40
+switzerland,LightGBM,none,correlation,median,f1,0.8882575757575757,0.9795918367346939,40
+switzerland,LightGBM,none,correlation,median,mcc,0.0,0.0,40
+switzerland,LightGBM,none,correlation,median,roc_auc,0.13029891304347826,0.6260416666666666,40
+switzerland,LightGBM,none,correlation,median,pr_auc_average_precision,0.7944494289820194,0.9822261199461929,40
+switzerland,LightGBM,none,correlation,median,brier_score,0.04118653197498502,0.20378055266564368,40
+switzerland,LightGBM,none,correlation,median,rmse_probability,0.2029446133203393,0.4513691982688862,40
+switzerland,Stacking (XGB meta),none,correlation,median,accuracy,0.76,0.92,46
+switzerland,Stacking (XGB meta),none,correlation,median,precision,0.7927083333333333,0.9583333333333334,46
+switzerland,Stacking (XGB meta),none,correlation,median,recall_sensitivity,0.8695652173913043,1.0,46
+switzerland,Stacking (XGB meta),none,correlation,median,specificity,0.0,0.0,46
+switzerland,Stacking (XGB meta),none,correlation,median,f1,0.8636363636363636,0.9583333333333334,46
+switzerland,Stacking (XGB meta),none,correlation,median,mcc,-0.11398102123038255,0.0,46
+switzerland,Stacking (XGB meta),none,correlation,median,roc_auc,0.15587944664031622,0.5899621212121212,46
+switzerland,Stacking (XGB meta),none,correlation,median,pr_auc_average_precision,0.8227623313591694,0.9757414049705628,46
+switzerland,Stacking (XGB meta),none,correlation,median,brier_score,0.051020032064668895,0.21117551234593876,46
+switzerland,Stacking (XGB meta),none,correlation,median,rmse_probability,0.2258761387701321,0.45953059109857386,46
+switzerland,ExtraTrees,RO,correlation,median,accuracy,0.68,0.96,46
+switzerland,ExtraTrees,RO,correlation,median,precision,0.8260869565217391,0.96,46
+switzerland,ExtraTrees,RO,correlation,median,recall_sensitivity,0.7433300395256917,1.0,46
+switzerland,ExtraTrees,RO,correlation,median,specificity,0.0,0.0,46
+switzerland,ExtraTrees,RO,correlation,median,f1,0.8095238095238095,0.9795918367346939,46
+switzerland,ExtraTrees,RO,correlation,median,mcc,-0.18161968123212874,0.0,46
+switzerland,ExtraTrees,RO,correlation,median,roc_auc,0.3716650197628458,0.5,46
+switzerland,ExtraTrees,RO,correlation,median,pr_auc_average_precision,0.8274120082815735,0.96,46
+switzerland,ExtraTrees,RO,correlation,median,brier_score,0.04,0.2502876616870967,46
+switzerland,ExtraTrees,RO,correlation,median,rmse_probability,0.2,0.500258075283485,46
+switzerland,CatBoost,RO,correlation,median,accuracy,0.72,0.92,44
+switzerland,CatBoost,RO,correlation,median,precision,0.8013636363636364,0.9583333333333334,44
+switzerland,CatBoost,RO,correlation,median,recall_sensitivity,0.8187747035573123,1.0,44
+switzerland,CatBoost,RO,correlation,median,specificity,0.0,0.0,44
+switzerland,CatBoost,RO,correlation,median,f1,0.8372093023255814,0.9583333333333334,44
+switzerland,CatBoost,RO,correlation,median,mcc,-0.16116459280507606,0.0,44
+switzerland,CatBoost,RO,correlation,median,roc_auc,0.0,0.901677489177489,44
+switzerland,CatBoost,RO,correlation,median,pr_auc_average_precision,0.7283418838175709,0.9909961934955143,44
+switzerland,CatBoost,RO,correlation,median,brier_score,0.05243847556949751,0.24298163476344947,44
+switzerland,CatBoost,RO,correlation,median,rmse_probability,0.22899448125528774,0.49287408007096284,44
+switzerland,LightGBM,RO,correlation,median,accuracy,0.763,0.96,44
+switzerland,LightGBM,RO,correlation,median,precision,0.8198181818181819,0.96,44
+switzerland,LightGBM,RO,correlation,median,recall_sensitivity,0.8695652173913043,1.0,44
+switzerland,LightGBM,RO,correlation,median,specificity,0.0,0.0,44
+switzerland,LightGBM,RO,correlation,median,f1,0.865530303030303,0.9795918367346939,44
+switzerland,LightGBM,RO,correlation,median,mcc,-0.10889310129609417,0.0,44
+switzerland,LightGBM,RO,correlation,median,roc_auc,0.16721014492753622,0.6205163043478259,44
+switzerland,LightGBM,RO,correlation,median,pr_auc_average_precision,0.8354199566695416,0.9815792177804541,44
+switzerland,LightGBM,RO,correlation,median,brier_score,0.040284675712085695,0.23757030817399277,44
+switzerland,LightGBM,RO,correlation,median,rmse_probability,0.20069598747360978,0.48734538606688527,44
+switzerland,Stacking (XGB meta),RO,correlation,median,accuracy,0.84,0.96,43
+switzerland,Stacking (XGB meta),RO,correlation,median,precision,0.84,0.96,43
+switzerland,Stacking (XGB meta),RO,correlation,median,recall_sensitivity,1.0,1.0,43
+switzerland,Stacking (XGB meta),RO,correlation,median,specificity,0.0,0.0,43
+switzerland,Stacking (XGB meta),RO,correlation,median,f1,0.9130434782608695,0.9795918367346939,43
+switzerland,Stacking (XGB meta),RO,correlation,median,mcc,0.0,0.0,43
+switzerland,Stacking (XGB meta),RO,correlation,median,roc_auc,0.2708333333333333,0.7952651515151515,43
+switzerland,Stacking (XGB meta),RO,correlation,median,pr_auc_average_precision,0.8450015818684454,0.9907574306731916,43
+switzerland,Stacking (XGB meta),RO,correlation,median,brier_score,0.04171505414346587,0.16184531121495407,43
+switzerland,Stacking (XGB meta),RO,correlation,median,rmse_probability,0.20424263036800575,0.4022996323976655,43
+switzerland,ExtraTrees,TL,correlation,median,accuracy,0.76,0.9569999999999999,44
+switzerland,ExtraTrees,TL,correlation,median,precision,0.7916666666666666,0.9598749999999999,44
+switzerland,ExtraTrees,TL,correlation,median,recall_sensitivity,0.8699728260869565,1.0,44
+switzerland,ExtraTrees,TL,correlation,median,specificity,0.0,0.0,44
+switzerland,ExtraTrees,TL,correlation,median,f1,0.8636363636363636,0.9779974489795917,44
+switzerland,ExtraTrees,TL,correlation,median,mcc,-0.12869789041755736,0.0,44
+switzerland,ExtraTrees,TL,correlation,median,roc_auc,0.20958333333333334,0.4080965909090909,44
+switzerland,ExtraTrees,TL,correlation,median,pr_auc_average_precision,0.7042489111872818,0.949518518484122,44
+switzerland,ExtraTrees,TL,correlation,median,brier_score,0.04666087098765432,0.22585115802469136,44
+switzerland,ExtraTrees,TL,correlation,median,rmse_probability,0.2159109375804895,0.475238001452518,44
+switzerland,CatBoost,TL,correlation,median,accuracy,0.76,0.96,44
+switzerland,CatBoost,TL,correlation,median,precision,0.8019565217391305,0.96,44
+switzerland,CatBoost,TL,correlation,median,recall_sensitivity,0.8667207792207793,1.0,44
+switzerland,CatBoost,TL,correlation,median,specificity,0.0,0.0,44
+switzerland,CatBoost,TL,correlation,median,f1,0.8636363636363636,0.9795918367346939,44
+switzerland,CatBoost,TL,correlation,median,mcc,-0.12869789041755736,0.0,44
+switzerland,CatBoost,TL,correlation,median,roc_auc,0.26317934782608693,0.6545678053830227,44
+switzerland,CatBoost,TL,correlation,median,pr_auc_average_precision,0.8529716715973806,0.9714725041861832,44
+switzerland,CatBoost,TL,correlation,median,brier_score,0.039657453659070675,0.2092055796680626,44
+switzerland,CatBoost,TL,correlation,median,rmse_probability,0.19914179279805833,0.45737809756468917,44
+switzerland,LightGBM,TL,correlation,median,accuracy,0.808,0.96,49
+switzerland,LightGBM,TL,correlation,median,precision,0.808,0.96,49
+switzerland,LightGBM,TL,correlation,median,recall_sensitivity,1.0,1.0,49
+switzerland,LightGBM,TL,correlation,median,specificity,0.0,0.0,49
+switzerland,LightGBM,TL,correlation,median,f1,0.893719806763285,0.9795918367346939,49
+switzerland,LightGBM,TL,correlation,median,mcc,0.0,0.0,49
+switzerland,LightGBM,TL,correlation,median,roc_auc,0.26956521739130435,0.7393939393939394,49
+switzerland,LightGBM,TL,correlation,median,pr_auc_average_precision,0.887781284314465,0.9817252644418144,49
+switzerland,LightGBM,TL,correlation,median,brier_score,0.03994511026250238,0.1873114432188269,49
+switzerland,LightGBM,TL,correlation,median,rmse_probability,0.19986267593218696,0.4324700756271436,49
+switzerland,Stacking (XGB meta),TL,correlation,median,accuracy,0.764,0.96,45
+switzerland,Stacking (XGB meta),TL,correlation,median,precision,0.764,0.96,45
+switzerland,Stacking (XGB meta),TL,correlation,median,recall_sensitivity,1.0,1.0,45
+switzerland,Stacking (XGB meta),TL,correlation,median,specificity,0.0,0.0,45
+switzerland,Stacking (XGB meta),TL,correlation,median,f1,0.8661616161616161,0.9795918367346939,45
+switzerland,Stacking (XGB meta),TL,correlation,median,mcc,0.0,0.0,45
+switzerland,Stacking (XGB meta),TL,correlation,median,roc_auc,0.0,0.10760869565217389,45
+switzerland,Stacking (XGB meta),TL,correlation,median,pr_auc_average_precision,0.6186678172880051,0.9163047016800296,45
+switzerland,Stacking (XGB meta),TL,correlation,median,brier_score,0.042052935249570184,0.23391103430306112,45
+switzerland,Stacking (XGB meta),TL,correlation,median,rmse_probability,0.20506653864587857,0.48348463447302287,45
+switzerland,ExtraTrees,RO+TL,none,median,accuracy,0.6,0.92,46
+switzerland,ExtraTrees,RO+TL,none,median,precision,0.7391304347826086,0.9583333333333334,46
+switzerland,ExtraTrees,RO+TL,none,median,recall_sensitivity,0.7528409090909091,0.9947916666666666,46
+switzerland,ExtraTrees,RO+TL,none,median,specificity,0.0,0.0,46
+switzerland,ExtraTrees,RO+TL,none,median,f1,0.75,0.9583333333333334,46
+switzerland,ExtraTrees,RO+TL,none,median,mcc,-0.24338415547422793,-0.005208333333333333,46
+switzerland,ExtraTrees,RO+TL,none,median,roc_auc,0.37642045454545453,0.4973958333333333,46
+switzerland,ExtraTrees,RO+TL,none,median,pr_auc_average_precision,0.740866704805492,0.9584027777777778,46
+switzerland,ExtraTrees,RO+TL,none,median,brier_score,0.07802839137996219,0.328881530813066,46
+switzerland,ExtraTrees,RO+TL,none,median,rmse_probability,0.27933562497462117,0.5734663158196394,46
+switzerland,CatBoost,RO+TL,none,median,accuracy,0.76,0.96,45
+switzerland,CatBoost,RO+TL,none,median,precision,0.7916666666666666,0.96,45
+switzerland,CatBoost,RO+TL,none,median,recall_sensitivity,0.8189723320158103,1.0,45
+switzerland,CatBoost,RO+TL,none,median,specificity,0.0,0.0,45
+switzerland,CatBoost,RO+TL,none,median,f1,0.8636363636363636,0.9795918367346939,45
+switzerland,CatBoost,RO+TL,none,median,mcc,-0.13636363636363635,0.0,45
+switzerland,CatBoost,RO+TL,none,median,roc_auc,0.041666666666666664,0.5821428571428572,45
+switzerland,CatBoost,RO+TL,none,median,pr_auc_average_precision,0.7385557359856547,0.9769050470111766,45
+switzerland,CatBoost,RO+TL,none,median,brier_score,0.03949512977978812,0.23454440665188359,45
+switzerland,CatBoost,RO+TL,none,median,rmse_probability,0.1987338163911667,0.4842965591211534,45
+switzerland,LightGBM,RO+TL,none,median,accuracy,0.763,0.96,44
+switzerland,LightGBM,RO+TL,none,median,precision,0.8,0.96,44
+switzerland,LightGBM,RO+TL,none,median,recall_sensitivity,0.90508658008658,1.0,44
+switzerland,LightGBM,RO+TL,none,median,specificity,0.0,0.0,44
+switzerland,LightGBM,RO+TL,none,median,f1,0.865530303030303,0.9795918367346939,44
+switzerland,LightGBM,RO+TL,none,median,mcc,-0.1272125312334476,0.0,44
+switzerland,LightGBM,RO+TL,none,median,roc_auc,0.2051371635610766,0.6163690476190475,44
+switzerland,LightGBM,RO+TL,none,median,pr_auc_average_precision,0.8272160050419343,0.9708823386203701,44
+switzerland,LightGBM,RO+TL,none,median,brier_score,0.04009357271620888,0.2348882761568633,44
+switzerland,LightGBM,RO+TL,none,median,rmse_probability,0.2002337861806481,0.4845353814371069,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,accuracy,0.763,0.96,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,precision,0.763,0.96,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,recall_sensitivity,1.0,1.0,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,specificity,0.0,0.0,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,f1,0.865530303030303,0.9795918367346939,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,mcc,0.0,0.0,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,roc_auc,0.39614583333333336,0.6451231060606061,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,pr_auc_average_precision,0.7864573549940397,0.9701582772601794,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,brier_score,0.03937454805727439,0.2330382757696741,44
+switzerland,Stacking (XGB meta),RO+TL,none,median,rmse_probability,0.19842586929139047,0.4826977727017365,44
+switzerland,ExtraTrees,RO+TL,RFE,median,accuracy,0.724,0.956,45
+switzerland,ExtraTrees,RO+TL,RFE,median,precision,0.7958333333333333,0.9598333333333333,45
+switzerland,ExtraTrees,RO+TL,RFE,median,recall_sensitivity,0.7916666666666666,0.9958333333333332,45
+switzerland,ExtraTrees,RO+TL,RFE,median,specificity,0.0,0.0,45
+switzerland,ExtraTrees,RO+TL,RFE,median,f1,0.8398520084566596,0.9774659863945577,45
+switzerland,ExtraTrees,RO+TL,RFE,median,mcc,-0.13559706176902844,-0.004166666666666726,45
+switzerland,ExtraTrees,RO+TL,RFE,median,roc_auc,0.3958333333333333,0.4979166666666666,45
+switzerland,ExtraTrees,RO+TL,RFE,median,pr_auc_average_precision,0.7962400793650793,0.9598402777777777,45
+switzerland,ExtraTrees,RO+TL,RFE,median,brier_score,0.04387225175756175,0.21413225454599485,45
+switzerland,ExtraTrees,RO+TL,RFE,median,rmse_probability,0.20805753331560306,0.46274352003617303,45
+switzerland,CatBoost,RO+TL,RFE,median,accuracy,0.72,0.96,41
+switzerland,CatBoost,RO+TL,RFE,median,precision,0.8181818181818182,0.96,41
+switzerland,CatBoost,RO+TL,RFE,median,recall_sensitivity,0.782608695652174,1.0,41
+switzerland,CatBoost,RO+TL,RFE,median,specificity,0.0,0.0,41
+switzerland,CatBoost,RO+TL,RFE,median,f1,0.8372093023255814,0.9795918367346939,41
+switzerland,CatBoost,RO+TL,RFE,median,mcc,-0.16116459280507606,0.0,41
+switzerland,CatBoost,RO+TL,RFE,median,roc_auc,0.25,0.7083333333333334,41
+switzerland,CatBoost,RO+TL,RFE,median,pr_auc_average_precision,0.8764446605088316,0.9868127973920308,41
+switzerland,CatBoost,RO+TL,RFE,median,brier_score,0.03914722105813477,0.2401703075089358,41
+switzerland,CatBoost,RO+TL,RFE,median,rmse_probability,0.19785656688150324,0.49007173710482,41
+switzerland,LightGBM,RO+TL,RFE,median,accuracy,0.765,0.96,46
+switzerland,LightGBM,RO+TL,RFE,median,precision,0.7927083333333333,0.96,46
+switzerland,LightGBM,RO+TL,RFE,median,recall_sensitivity,0.8792613636363636,1.0,46
+switzerland,LightGBM,RO+TL,RFE,median,specificity,0.0,0.0,46
+switzerland,LightGBM,RO+TL,RFE,median,f1,0.8667929292929293,0.9795918367346939,46
+switzerland,LightGBM,RO+TL,RFE,median,mcc,-0.10889310129609417,0.0,46
+switzerland,LightGBM,RO+TL,RFE,median,roc_auc,0.2647192028985507,0.5416666666666666,46
+switzerland,LightGBM,RO+TL,RFE,median,pr_auc_average_precision,0.8623282850559613,0.9764127764198853,46
+switzerland,LightGBM,RO+TL,RFE,median,brier_score,0.03996770943812382,0.23423896717895673,46
+switzerland,LightGBM,RO+TL,RFE,median,rmse_probability,0.199919257296728,0.4837834677015855,46
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,accuracy,0.8,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,precision,0.8,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,recall_sensitivity,1.0,1.0,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,specificity,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,f1,0.8888888888888888,0.9795918367346939,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,mcc,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,roc_auc,0.29583333333333334,0.5948051948051948,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,pr_auc_average_precision,0.8122679460037256,0.9663064281256502,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,brier_score,0.042058608898801704,0.20244064941752532,45
+switzerland,Stacking (XGB meta),RO+TL,RFE,median,rmse_probability,0.2050731042277402,0.4499306513198672,45
+switzerland,ExtraTrees,RO+TL,correlation,KNN,accuracy,0.68,0.92,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,precision,0.8181818181818182,0.9583333333333334,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,recall_sensitivity,0.75,1.0,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,specificity,0.0,0.0,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,f1,0.8095238095238095,0.9583333333333334,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,mcc,-0.1846372364689991,0.0,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,roc_auc,0.375,0.5,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,pr_auc_average_precision,0.8206637806637807,0.9584027777777778,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,brier_score,0.056234549226979985,0.24028950330263946,41
+switzerland,ExtraTrees,RO+TL,correlation,KNN,rmse_probability,0.23713824918595477,0.490193332576688,41
+switzerland,CatBoost,RO+TL,correlation,KNN,accuracy,0.64,0.956,45
+switzerland,CatBoost,RO+TL,correlation,KNN,precision,0.7657142857142857,0.9598333333333333,45
+switzerland,CatBoost,RO+TL,correlation,KNN,recall_sensitivity,0.7754545454545454,1.0,45
+switzerland,CatBoost,RO+TL,correlation,KNN,specificity,0.0,0.0,45
+switzerland,CatBoost,RO+TL,correlation,KNN,f1,0.7804878048780488,0.9774659863945577,45
+switzerland,CatBoost,RO+TL,correlation,KNN,mcc,-0.2171475351283754,0.0,45
+switzerland,CatBoost,RO+TL,correlation,KNN,roc_auc,0.0,0.9043478260869563,45
+switzerland,CatBoost,RO+TL,correlation,KNN,pr_auc_average_precision,0.7375776798709754,0.9927070001254784,45
+switzerland,CatBoost,RO+TL,correlation,KNN,brier_score,0.04195441838472873,0.31941007849784275,45
+switzerland,CatBoost,RO+TL,correlation,KNN,rmse_probability,0.20444510890663842,0.565140364610171,45
+switzerland,LightGBM,RO+TL,correlation,KNN,accuracy,0.766,0.96,47
+switzerland,LightGBM,RO+TL,correlation,KNN,precision,0.7979166666666666,0.96,47
+switzerland,LightGBM,RO+TL,correlation,KNN,recall_sensitivity,0.8703804347826086,1.0,47
+switzerland,LightGBM,RO+TL,correlation,KNN,specificity,0.0,0.0,47
+switzerland,LightGBM,RO+TL,correlation,KNN,f1,0.8674242424242424,0.9795918367346939,47
+switzerland,LightGBM,RO+TL,correlation,KNN,mcc,-0.10786844699407491,0.0,47
+switzerland,LightGBM,RO+TL,correlation,KNN,roc_auc,0.08958333333333333,0.4320652173913044,47
+switzerland,LightGBM,RO+TL,correlation,KNN,pr_auc_average_precision,0.7880666385403943,0.9668194608992727,47
+switzerland,LightGBM,RO+TL,correlation,KNN,brier_score,0.040014846567425176,0.23501995894039723,47
+switzerland,LightGBM,RO+TL,correlation,KNN,rmse_probability,0.20003711211931993,0.48457016307107004,47
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,accuracy,0.763,0.96,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,precision,0.763,0.96,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,recall_sensitivity,1.0,1.0,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,specificity,0.0,0.0,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,f1,0.865530303030303,0.9795918367346939,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,mcc,0.0,0.0,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,roc_auc,0.41666666666666663,0.8175681818181818,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,pr_auc_average_precision,0.8570879146948635,0.9913321608946609,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,brier_score,0.038964701670400954,0.22858955597685532,44
+switzerland,Stacking (XGB meta),RO+TL,correlation,KNN,rmse_probability,0.19739393457718224,0.4780258580434934,44
+switzerland,ExtraTrees,RO+TL,correlation,MICE,accuracy,0.68,0.9579999999999999,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,precision,0.7727272727272727,0.9599166666666666,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,recall_sensitivity,0.7505952380952381,1.0,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,specificity,0.0,0.0,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,f1,0.8095238095238095,0.9785289115646257,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,mcc,-0.1901842427758309,0.0,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,roc_auc,0.37529761904761905,0.5,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,pr_auc_average_precision,0.7759504281949934,0.9599201388888888,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,brier_score,0.04082779551737912,0.2872783286613358,43
+switzerland,ExtraTrees,RO+TL,correlation,MICE,rmse_probability,0.20189074328496567,0.5359687187515467,43
+switzerland,CatBoost,RO+TL,correlation,MICE,accuracy,0.68,0.9569999999999999,44
+switzerland,CatBoost,RO+TL,correlation,MICE,precision,0.7551136363636364,0.9598749999999999,44
+switzerland,CatBoost,RO+TL,correlation,MICE,recall_sensitivity,0.753125,1.0,44
+switzerland,CatBoost,RO+TL,correlation,MICE,specificity,0.0,0.0,44
+switzerland,CatBoost,RO+TL,correlation,MICE,f1,0.8095238095238095,0.9779974489795917,44
+switzerland,CatBoost,RO+TL,correlation,MICE,mcc,-0.16571045299983225,0.0,44
+switzerland,CatBoost,RO+TL,correlation,MICE,roc_auc,0.0,0.875,44
+switzerland,CatBoost,RO+TL,correlation,MICE,pr_auc_average_precision,0.7438756671572953,0.9947856280193237,44
+switzerland,CatBoost,RO+TL,correlation,MICE,brier_score,0.04111314947142933,0.2796864860942444,44
+switzerland,CatBoost,RO+TL,correlation,MICE,rmse_probability,0.20259946307171903,0.5287173871093963,44
+switzerland,LightGBM,RO+TL,correlation,MICE,accuracy,0.72,0.96,45
+switzerland,LightGBM,RO+TL,correlation,MICE,precision,0.8103896103896104,0.96,45
+switzerland,LightGBM,RO+TL,correlation,MICE,recall_sensitivity,0.8103896103896104,1.0,45
+switzerland,LightGBM,RO+TL,correlation,MICE,specificity,0.0,0.0,45
+switzerland,LightGBM,RO+TL,correlation,MICE,f1,0.8372093023255814,0.9795918367346939,45
+switzerland,LightGBM,RO+TL,correlation,MICE,mcc,-0.16116459280507606,0.0,45
+switzerland,LightGBM,RO+TL,correlation,MICE,roc_auc,0.125,0.5424242424242424,45
+switzerland,LightGBM,RO+TL,correlation,MICE,pr_auc_average_precision,0.7980027434681553,0.9681290354829146,45
+switzerland,LightGBM,RO+TL,correlation,MICE,brier_score,0.040139355226304435,0.27812240842151087,45
+switzerland,LightGBM,RO+TL,correlation,MICE,rmse_probability,0.2003467461647338,0.5273724204346583,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,accuracy,0.764,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,precision,0.764,0.96,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,recall_sensitivity,1.0,1.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,specificity,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,f1,0.8661616161616161,0.9795918367346939,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,mcc,0.0,0.0,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,roc_auc,0.24021739130434783,0.5659090909090908,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,pr_auc_average_precision,0.7596481846327048,0.964860864063398,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,brier_score,0.0401089859114483,0.23437929625061787,45
+switzerland,Stacking (XGB meta),RO+TL,correlation,MICE,rmse_probability,0.2002722793143565,0.48399885350777316,45
+long_beach,ExtraTrees,RO+TL,correlation,median,accuracy,0.625,0.85,50
+long_beach,ExtraTrees,RO+TL,correlation,median,precision,0.7241379310344828,0.9557647058823528,50
+long_beach,ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.7185714285714285,0.932816091954023,50
+long_beach,ExtraTrees,RO+TL,correlation,median,specificity,0.2032142857142857,0.8145833333333332,50
+long_beach,ExtraTrees,RO+TL,correlation,median,f1,0.7486557568673291,0.8919642857142858,50
+long_beach,ExtraTrees,RO+TL,correlation,median,mcc,0.006735198826004061,0.6242029546985655,50
+long_beach,ExtraTrees,RO+TL,correlation,median,roc_auc,0.4406347962382446,0.8005208333333333,50
+long_beach,ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.6854504355510457,0.9444813262838442,50
+long_beach,ExtraTrees,RO+TL,correlation,median,brier_score,0.14685861111111112,0.2924934444444444,50
+long_beach,ExtraTrees,RO+TL,correlation,median,rmse_probability,0.3830259146748834,0.5408261474075688,50
+long_beach,CatBoost,RO+TL,correlation,median,accuracy,0.55,0.775,50
+long_beach,CatBoost,RO+TL,correlation,median,precision,0.6619031830238727,0.9252849002849003,50
+long_beach,CatBoost,RO+TL,correlation,median,recall_sensitivity,0.6074999999999999,0.863578431372549,50
+long_beach,CatBoost,RO+TL,correlation,median,specificity,0.12361111111111112,0.795,50
+long_beach,CatBoost,RO+TL,correlation,median,f1,0.6787230458221024,0.85960407239819,50
+long_beach,CatBoost,RO+TL,correlation,median,mcc,-0.16285808920048556,0.451132621475773,50
+long_beach,CatBoost,RO+TL,correlation,median,roc_auc,0.3573087774294671,0.7908730158730158,50
+long_beach,CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.6379184826230105,0.9467117480717546,50
+long_beach,CatBoost,RO+TL,correlation,median,brier_score,0.163701784139569,0.30008069253147107,50
+long_beach,CatBoost,RO+TL,correlation,median,rmse_probability,0.40459989243715017,0.5477920610890312,50
+long_beach,LightGBM,RO+TL,correlation,median,accuracy,0.46125,0.78875,50
+long_beach,LightGBM,RO+TL,correlation,median,precision,0.625,0.9250574712643678,50
+long_beach,LightGBM,RO+TL,correlation,median,recall_sensitivity,0.5818965517241379,0.8992241379310345,50
+long_beach,LightGBM,RO+TL,correlation,median,specificity,0.018750000000000006,0.6291666666666664,50
+long_beach,LightGBM,RO+TL,correlation,median,f1,0.6016071428571428,0.86796875,50
+long_beach,LightGBM,RO+TL,correlation,median,mcc,-0.23131812434009402,0.38207056315216614,50
+long_beach,LightGBM,RO+TL,correlation,median,roc_auc,0.2286050156739812,0.6986717267552182,50
+long_beach,LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.5878821200858544,0.9082369365195585,50
+long_beach,LightGBM,RO+TL,correlation,median,brier_score,0.17139792387589464,0.35477276798753205,50
+long_beach,LightGBM,RO+TL,correlation,median,rmse_probability,0.4139859372913029,0.5956236918292457,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,accuracy,0.5862499999999999,0.85,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,precision,0.6571428571428571,0.8806985294117646,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,recall_sensitivity,0.7920576735092864,1.0,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,specificity,0.0,0.41396103896103886,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,f1,0.7336696260425074,0.9161309523809523,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,mcc,-0.18840369249615657,0.37352738987994405,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,roc_auc,0.35799491167434716,0.7566919191919192,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,pr_auc_average_precision,0.7000042215100775,0.9398905547369177,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,brier_score,0.1339434667071796,0.2571227174777925,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,median,rmse_probability,0.36598038620866313,0.5070717747723323,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,accuracy,0.580625,0.844375,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,precision,0.580625,0.844375,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,recall_sensitivity,1.0,1.0,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,specificity,0.0,0.0,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,f1,0.7346230158730158,0.9155868196964088,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,mcc,0.0,0.0,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,roc_auc,0.35416666666666663,0.8047561813186812,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,pr_auc_average_precision,0.6266596135154539,0.9360602228427263,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,brier_score,0.14437215477446982,0.25531949864658954,50
+long_beach,"Stacking (XGB meta, Platt)",RO+TL,correlation,median,rmse_probability,0.3799132861442018,0.5052853379868646,50
+long_beach,Soft voting,RO+TL,correlation,median,accuracy,0.48062499999999997,0.744375,50
+long_beach,Soft voting,RO+TL,correlation,median,precision,0.6151785714285714,0.8546703296703296,50
+long_beach,Soft voting,RO+TL,correlation,median,recall_sensitivity,0.5778571428571428,0.8896915584415584,50
+long_beach,Soft voting,RO+TL,correlation,median,specificity,0.018750000000000006,0.5770833333333333,50
+long_beach,Soft voting,RO+TL,correlation,median,f1,0.6283797729618162,0.8206980519480519,50
+long_beach,Soft voting,RO+TL,correlation,median,mcc,-0.22246353176424333,0.3036624168167808,50
+long_beach,Soft voting,RO+TL,correlation,median,roc_auc,0.3338744588744589,0.6991964285714285,50
+long_beach,Soft voting,RO+TL,correlation,median,pr_auc_average_precision,0.6537091577276031,0.8940698351360312,50
+long_beach,Soft voting,RO+TL,correlation,median,brier_score,0.17509550017255426,0.30552364182299235,50
+long_beach,Soft voting,RO+TL,correlation,median,rmse_probability,0.4184374378887945,0.5527415203689273,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,accuracy,0.5,0.794375,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,precision,0.620343137254902,0.9136424731182795,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,recall_sensitivity,0.6364215686274509,0.922739651416122,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,specificity,0.0,0.4381944444444444,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,f1,0.645628078817734,0.8783403361344537,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,mcc,-0.2509547060599575,0.2738844084177917,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,roc_auc,0.3573064630681818,0.7188659361073153,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,pr_auc_average_precision,0.6506781052498957,0.9322689828372023,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,brier_score,0.14587500348212637,0.295992564893195,50
+long_beach,Drop-one: ExtraTrees,RO+TL,correlation,median,rmse_probability,0.38182460556570674,0.5440422181943859,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,accuracy,0.525,0.775,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,precision,0.669345238095238,0.8974025974025973,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,recall_sensitivity,0.6093521421107628,0.8925,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,specificity,0.08503787878787879,0.5352272727272727,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,f1,0.644442538593482,0.8637526652452024,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,mcc,-0.18393750753051719,0.3770795984413304,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,roc_auc,0.4056299603174603,0.8286086309523809,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,pr_auc_average_precision,0.640642241325773,0.9456004574496748,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,brier_score,0.13792781797304146,0.3204006582077713,50
+long_beach,Drop-one: CatBoost,RO+TL,correlation,median,rmse_probability,0.3713756524499355,0.5660364040655242,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,accuracy,0.505625,0.794375,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,precision,0.6256773399014779,0.8866161616161615,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,recall_sensitivity,0.6128787878787879,0.8983928571428572,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,specificity,0.1,0.619375,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,f1,0.645487012987013,0.8700367647058823,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,mcc,-0.1953136422102416,0.4473499259245591,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,roc_auc,0.3180135836385836,0.7715936642829153,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,pr_auc_average_precision,0.58922211426472,0.9341701752115734,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,brier_score,0.1381400948684649,0.2860399115122877,50
+long_beach,Drop-one: LightGBM,RO+TL,correlation,median,rmse_probability,0.3716617031699902,0.5348260003982896,50
+long_beach,XGBoost,RO+TL,correlation,median,accuracy,0.55,0.8,50
+long_beach,XGBoost,RO+TL,correlation,median,precision,0.6387700534759359,0.9025853889943073,50
+long_beach,XGBoost,RO+TL,correlation,median,recall_sensitivity,0.7303030303030303,0.9433080808080808,50
+long_beach,XGBoost,RO+TL,correlation,median,specificity,0.0,0.375,50
+long_beach,XGBoost,RO+TL,correlation,median,f1,0.7003947368421052,0.8857142857142857,50
+long_beach,XGBoost,RO+TL,correlation,median,mcc,-0.272961703200369,0.31086226163489933,50
+long_beach,XGBoost,RO+TL,correlation,median,roc_auc,0.3243556293485136,0.6979492187499999,50
+long_beach,XGBoost,RO+TL,correlation,median,pr_auc_average_precision,0.6303967595243047,0.9336749016951224,50
+long_beach,XGBoost,RO+TL,correlation,median,brier_score,0.1768870697938837,0.3276574783057687,50
+long_beach,XGBoost,RO+TL,correlation,median,rmse_probability,0.42057832581945115,0.5724092153394573,50
+long_beach,LogisticRegression,RO+TL,correlation,median,accuracy,0.45,0.8024999999999998,50
+long_beach,LogisticRegression,RO+TL,correlation,median,precision,0.6554347826086957,0.9892857142857142,50
+long_beach,LogisticRegression,RO+TL,correlation,median,recall_sensitivity,0.4572727272727273,0.7967857142857143,50
+long_beach,LogisticRegression,RO+TL,correlation,median,specificity,0.3,0.9795454545454544,50
+long_beach,LogisticRegression,RO+TL,correlation,median,f1,0.5514901960784314,0.8471988795518206,50
+long_beach,LogisticRegression,RO+TL,correlation,median,mcc,-0.19134485014099956,0.5963284464155256,50
+long_beach,LogisticRegression,RO+TL,correlation,median,roc_auc,0.28547667050691244,0.8815995297805642,50
+long_beach,LogisticRegression,RO+TL,correlation,median,pr_auc_average_precision,0.5974789538911937,0.9581673538660508,50
+long_beach,LogisticRegression,RO+TL,correlation,median,brier_score,0.19212470533671588,0.30931219238465324,50
+long_beach,LogisticRegression,RO+TL,correlation,median,rmse_probability,0.4383022582086152,0.5561578171056782,50
+long_beach,SVM,RO+TL,correlation,median,accuracy,0.48062499999999997,0.744375,50
+long_beach,SVM,RO+TL,correlation,median,precision,0.6842105263157895,0.9545454545454546,50
+long_beach,SVM,RO+TL,correlation,median,recall_sensitivity,0.4827586206896552,0.7481854838709677,50
+long_beach,SVM,RO+TL,correlation,median,specificity,0.26875,0.8975,50
+long_beach,SVM,RO+TL,correlation,median,f1,0.5728571428571428,0.8059615384615385,50
+long_beach,SVM,RO+TL,correlation,median,mcc,-0.10404892901404478,0.4709455414874101,50
+long_beach,SVM,RO+TL,correlation,median,roc_auc,0.3784455128205128,0.7745411255411255,50
+long_beach,SVM,RO+TL,correlation,median,pr_auc_average_precision,0.6411099463329111,0.9494234647709969,50
+long_beach,SVM,RO+TL,correlation,median,brier_score,0.20563817387943262,0.30427512176907867,50
+long_beach,SVM,RO+TL,correlation,median,rmse_probability,0.4534727930339104,0.5515569045458849,50
+long_beach,ExtraTrees,none,correlation,median,accuracy,0.555625,0.825,50
+long_beach,ExtraTrees,none,correlation,median,precision,0.6333333333333333,0.9124776785714286,50
+long_beach,ExtraTrees,none,correlation,median,recall_sensitivity,0.6666666666666666,0.9333333333333333,50
+long_beach,ExtraTrees,none,correlation,median,specificity,0.12901785714285713,0.6948863636363635,50
+long_beach,ExtraTrees,none,correlation,median,f1,0.6621853146853147,0.8915384615384616,50
+long_beach,ExtraTrees,none,correlation,median,mcc,-0.10059420308199396,0.4898919677253391,50
+long_beach,ExtraTrees,none,correlation,median,roc_auc,0.454358203125,0.7501654475792408,50
+long_beach,ExtraTrees,none,correlation,median,pr_auc_average_precision,0.6829405318662026,0.9331918041169626,50
+long_beach,ExtraTrees,none,correlation,median,brier_score,0.17292652777777778,0.32720736111111104,50
+long_beach,ExtraTrees,none,correlation,median,rmse_probability,0.41584214591512036,0.5720163075246334,50
+long_beach,CatBoost,none,correlation,median,accuracy,0.605625,0.825,50
+long_beach,CatBoost,none,correlation,median,precision,0.6674172794117648,0.8874183006535947,50
+long_beach,CatBoost,none,correlation,median,recall_sensitivity,0.7408333333333333,0.9403492647058823,50
+long_beach,CatBoost,none,correlation,median,specificity,0.0,0.6093749999999999,50
+long_beach,CatBoost,none,correlation,median,f1,0.7341228070175438,0.8985915492957747,50
+long_beach,CatBoost,none,correlation,median,mcc,-0.1784953156477224,0.4660705273448055,50
+long_beach,CatBoost,none,correlation,median,roc_auc,0.3512517755681818,0.7146375868055556,50
+long_beach,CatBoost,none,correlation,median,pr_auc_average_precision,0.6217282706359473,0.9338141992562251,50
+long_beach,CatBoost,none,correlation,median,brier_score,0.13804999369175974,0.28758864372444504,50
+long_beach,CatBoost,none,correlation,median,rmse_probability,0.3714888900590444,0.536260557845084,50
+long_beach,LightGBM,none,correlation,median,accuracy,0.525,0.8,50
+long_beach,LightGBM,none,correlation,median,precision,0.6086675579322638,0.873125,50
+long_beach,LightGBM,none,correlation,median,recall_sensitivity,0.7152901785714286,0.9375,50
+long_beach,LightGBM,none,correlation,median,specificity,0.0,0.37989510489510486,50
+long_beach,LightGBM,none,correlation,median,f1,0.6779661016949152,0.8823529411764706,50
+long_beach,LightGBM,none,correlation,median,mcc,-0.21047004016112153,0.26989574066336197,50
+long_beach,LightGBM,none,correlation,median,roc_auc,0.1900065104166667,0.6404204314954821,50
+long_beach,LightGBM,none,correlation,median,pr_auc_average_precision,0.5485421775800174,0.8898924473411538,50
+long_beach,LightGBM,none,correlation,median,brier_score,0.17890912277658969,0.33524996809276925,50
+long_beach,LightGBM,none,correlation,median,rmse_probability,0.42297424933811345,0.5789875238253328,50
+long_beach,Stacking (XGB meta),none,correlation,median,accuracy,0.675,0.919375,50
+long_beach,Stacking (XGB meta),none,correlation,median,precision,0.6688725490196078,0.917876447876448,50
+long_beach,Stacking (XGB meta),none,correlation,median,recall_sensitivity,0.8936884236453202,1.0,50
+long_beach,Stacking (XGB meta),none,correlation,median,specificity,0.018750000000000006,0.5968749999999998,50
+long_beach,Stacking (XGB meta),none,correlation,median,f1,0.7770491803278688,0.9527985074626866,50
+long_beach,Stacking (XGB meta),none,correlation,median,mcc,0.02358640882624317,0.7270652639179929,50
+long_beach,Stacking (XGB meta),none,correlation,median,roc_auc,0.3634529532967033,0.8332646520146519,50
+long_beach,Stacking (XGB meta),none,correlation,median,pr_auc_average_precision,0.6417291606940413,0.9315010067967199,50
+long_beach,Stacking (XGB meta),none,correlation,median,brier_score,0.1346328102050358,0.2605517696744493,50
+long_beach,Stacking (XGB meta),none,correlation,median,rmse_probability,0.36688853326893633,0.5103708998392907,50
+long_beach,ExtraTrees,RO,correlation,median,accuracy,0.65,0.9,50
+long_beach,ExtraTrees,RO,correlation,median,precision,0.7199622844827587,0.9407142857142857,50
+long_beach,ExtraTrees,RO,correlation,median,recall_sensitivity,0.7090588235294117,0.9642857142857143,50
+long_beach,ExtraTrees,RO,correlation,median,specificity,0.14285714285714285,0.7777777777777778,50
+long_beach,ExtraTrees,RO,correlation,median,f1,0.7628166160081054,0.9344827586206896,50
+long_beach,ExtraTrees,RO,correlation,median,mcc,-0.05306421883246752,0.7120456317085243,50
+long_beach,ExtraTrees,RO,correlation,median,roc_auc,0.35930735930735935,0.8891527777777777,50
+long_beach,ExtraTrees,RO,correlation,median,pr_auc_average_precision,0.7169300498893918,0.9669964223226618,50
+long_beach,ExtraTrees,RO,correlation,median,brier_score,0.12341897222222224,0.29896127777777776,50
+long_beach,ExtraTrees,RO,correlation,median,rmse_probability,0.3513097613911836,0.5467679718373326,50
+long_beach,CatBoost,RO,correlation,median,accuracy,0.55,0.775,50
+long_beach,CatBoost,RO,correlation,median,precision,0.6431153846153846,0.9025,50
+long_beach,CatBoost,RO,correlation,median,recall_sensitivity,0.6256773399014779,0.8541294642857142,50
+long_beach,CatBoost,RO,correlation,median,specificity,0.14821428571428572,0.7136363636363635,50
+long_beach,CatBoost,RO,correlation,median,f1,0.6446808510638298,0.8605494505494505,50
+long_beach,CatBoost,RO,correlation,median,mcc,-0.1407245636026278,0.4193623796722338,50
+long_beach,CatBoost,RO,correlation,median,roc_auc,0.3881290584415584,0.7398745519713261,50
+long_beach,CatBoost,RO,correlation,median,pr_auc_average_precision,0.6548094423459848,0.9210895201895731,50
+long_beach,CatBoost,RO,correlation,median,brier_score,0.17461732038209446,0.2997455385536938,50
+long_beach,CatBoost,RO,correlation,median,rmse_probability,0.41787002176655214,0.5474688994569609,50
+long_beach,LightGBM,RO,correlation,median,accuracy,0.525,0.769375,50
+long_beach,LightGBM,RO,correlation,median,precision,0.6029032258064516,0.8806985294117646,50
+long_beach,LightGBM,RO,correlation,median,recall_sensitivity,0.6201612903225806,0.9032258064516129,50
+long_beach,LightGBM,RO,correlation,median,specificity,0.0,0.59,50
+long_beach,LightGBM,RO,correlation,median,f1,0.6572727272727272,0.8586013986013986,50
+long_beach,LightGBM,RO,correlation,median,mcc,-0.18392688477030422,0.33080027369302234,50
+long_beach,LightGBM,RO,correlation,median,roc_auc,0.278405017921147,0.6436666666666667,50
+long_beach,LightGBM,RO,correlation,median,pr_auc_average_precision,0.5908240965927659,0.8727945037651789,50
+long_beach,LightGBM,RO,correlation,median,brier_score,0.19900924175891738,0.3310641315539856,50
+long_beach,LightGBM,RO,correlation,median,rmse_probability,0.4460890943723107,0.5753812290587118,50
+long_beach,Stacking (XGB meta),RO,correlation,median,accuracy,0.7,0.875,50
+long_beach,Stacking (XGB meta),RO,correlation,median,precision,0.6686936936936937,0.9098894348894349,50
+long_beach,Stacking (XGB meta),RO,correlation,median,recall_sensitivity,0.9354838709677419,1.0,50
+long_beach,Stacking (XGB meta),RO,correlation,median,specificity,0.0,0.4381944444444444,50
+long_beach,Stacking (XGB meta),RO,correlation,median,f1,0.8014516129032259,0.9315068493150684,50
+long_beach,Stacking (XGB meta),RO,correlation,median,mcc,-0.11470786693528087,0.5143159317181322,50
+long_beach,Stacking (XGB meta),RO,correlation,median,roc_auc,0.42677759740259746,0.8043831168831168,50
+long_beach,Stacking (XGB meta),RO,correlation,median,pr_auc_average_precision,0.6847185037637111,0.9507360057996577,50
+long_beach,Stacking (XGB meta),RO,correlation,median,brier_score,0.1320893722533424,0.2284075383364478,50
+long_beach,Stacking (XGB meta),RO,correlation,median,rmse_probability,0.3634391610325414,0.4779196753487779,50
+long_beach,ExtraTrees,TL,correlation,median,accuracy,0.6,0.844375,50
+long_beach,ExtraTrees,TL,correlation,median,precision,0.6654119318181818,0.9927419354838709,50
+long_beach,ExtraTrees,TL,correlation,median,recall_sensitivity,0.6686936936936937,0.911163101604278,50
+long_beach,ExtraTrees,TL,correlation,median,specificity,0.16666666666666666,0.9549999999999997,50
+long_beach,ExtraTrees,TL,correlation,median,f1,0.7262068965517241,0.9067193675889328,50
+long_beach,ExtraTrees,TL,correlation,median,mcc,-0.058049953542724804,0.4983615361384825,50
+long_beach,ExtraTrees,TL,correlation,median,roc_auc,0.35636608015640275,0.7671502100840337,50
+long_beach,ExtraTrees,TL,correlation,median,pr_auc_average_precision,0.700220826966597,0.9726114403354573,50
+long_beach,ExtraTrees,TL,correlation,median,brier_score,0.13872938888888892,0.32216074999999994,50
+long_beach,ExtraTrees,TL,correlation,median,rmse_probability,0.3724379294036527,0.5675482221995984,50
+long_beach,CatBoost,TL,correlation,median,accuracy,0.625,0.825,50
+long_beach,CatBoost,TL,correlation,median,precision,0.6984848484848485,0.8881746031746032,50
+long_beach,CatBoost,TL,correlation,median,recall_sensitivity,0.7369957983193278,0.9684794372294373,50
+long_beach,CatBoost,TL,correlation,median,specificity,0.0,0.5517094017094017,50
+long_beach,CatBoost,TL,correlation,median,f1,0.7314329738058551,0.8947990815154995,50
+long_beach,CatBoost,TL,correlation,median,mcc,-0.16325751884135786,0.5020445274700763,50
+long_beach,CatBoost,TL,correlation,median,roc_auc,0.2175515873015873,0.6747844747844747,50
+long_beach,CatBoost,TL,correlation,median,pr_auc_average_precision,0.6363623448603583,0.8931940369349219,50
+long_beach,CatBoost,TL,correlation,median,brier_score,0.14015250399137674,0.290592225270939,50
+long_beach,CatBoost,TL,correlation,median,rmse_probability,0.374333755939423,0.539058492397754,50
+long_beach,LightGBM,TL,correlation,median,accuracy,0.6,0.8,50
+long_beach,LightGBM,TL,correlation,median,precision,0.6866009852216749,0.877935606060606,50
+long_beach,LightGBM,TL,correlation,median,recall_sensitivity,0.6976515151515151,0.9611923076923077,50
+long_beach,LightGBM,TL,correlation,median,specificity,0.09090909090909091,0.5678571428571428,50
+long_beach,LightGBM,TL,correlation,median,f1,0.7185714285714285,0.8815508021390374,50
+long_beach,LightGBM,TL,correlation,median,mcc,-0.12601820669535593,0.4608403963039654,50
+long_beach,LightGBM,TL,correlation,median,roc_auc,0.32984918307498956,0.7293810176892073,50
+long_beach,LightGBM,TL,correlation,median,pr_auc_average_precision,0.665425710977004,0.8972568243419882,50
+long_beach,LightGBM,TL,correlation,median,brier_score,0.1595107313739759,0.3269563687727535,50
+long_beach,LightGBM,TL,correlation,median,rmse_probability,0.3993879459340856,0.5717702780472533,50
+long_beach,Stacking (XGB meta),TL,correlation,median,accuracy,0.5,0.825,50
+long_beach,Stacking (XGB meta),TL,correlation,median,precision,0.593043043043043,0.9228686635944701,50
+long_beach,Stacking (XGB meta),TL,correlation,median,recall_sensitivity,0.6514705882352941,0.9105238970588235,50
+long_beach,Stacking (XGB meta),TL,correlation,median,specificity,0.0,0.6924999999999999,50
+long_beach,Stacking (XGB meta),TL,correlation,median,f1,0.6326058201058201,0.8881746031746032,50
+long_beach,Stacking (XGB meta),TL,correlation,median,mcc,-0.25508013511580974,0.46740972624320093,50
+long_beach,Stacking (XGB meta),TL,correlation,median,roc_auc,0.22013888888888888,0.804853515625,50
+long_beach,Stacking (XGB meta),TL,correlation,median,pr_auc_average_precision,0.5531440696349875,0.9491722412441315,50
+long_beach,Stacking (XGB meta),TL,correlation,median,brier_score,0.1409762970947241,0.3273478577677378,50
+long_beach,Stacking (XGB meta),TL,correlation,median,rmse_probability,0.375114633242162,0.5721432111601166,50
+long_beach,ExtraTrees,RO+TL,none,median,accuracy,0.580625,0.844375,50
+long_beach,ExtraTrees,RO+TL,none,median,precision,0.6341165413533835,0.9117647058823529,50
+long_beach,ExtraTrees,RO+TL,none,median,recall_sensitivity,0.7519396551724138,0.9658333333333333,50
+long_beach,ExtraTrees,RO+TL,none,median,specificity,0.0,0.4913461538461538,50
+long_beach,ExtraTrees,RO+TL,none,median,f1,0.7146259497369959,0.9028169014084507,50
+long_beach,ExtraTrees,RO+TL,none,median,mcc,-0.2053035629817942,0.3804933666392327,50
+long_beach,ExtraTrees,RO+TL,none,median,roc_auc,0.37012903225806454,0.7843454301075269,50
+long_beach,ExtraTrees,RO+TL,none,median,pr_auc_average_precision,0.6851938301619571,0.9719468592361454,50
+long_beach,ExtraTrees,RO+TL,none,median,brier_score,0.13623455555555555,0.29692219444444445,50
+long_beach,ExtraTrees,RO+TL,none,median,rmse_probability,0.36895192536058957,0.5448930035523157,50
+long_beach,CatBoost,RO+TL,none,median,accuracy,0.56125,0.8,50
+long_beach,CatBoost,RO+TL,none,median,precision,0.6876785714285715,0.9084517045454545,50
+long_beach,CatBoost,RO+TL,none,median,recall_sensitivity,0.6243844696969697,0.9252849002849003,50
+long_beach,CatBoost,RO+TL,none,median,specificity,0.018750000000000006,0.5748106060606061,50
+long_beach,CatBoost,RO+TL,none,median,f1,0.692816091954023,0.8849579831932772,50
+long_beach,CatBoost,RO+TL,none,median,mcc,-0.1616426193085831,0.41849609296167567,50
+long_beach,CatBoost,RO+TL,none,median,roc_auc,0.34440625,0.6987351190476191,50
+long_beach,CatBoost,RO+TL,none,median,pr_auc_average_precision,0.7006731478201729,0.9232717389439293,50
+long_beach,CatBoost,RO+TL,none,median,brier_score,0.17166635381891923,0.2830126723885374,50
+long_beach,CatBoost,RO+TL,none,median,rmse_probability,0.41432458943644973,0.5319803390902142,50
+long_beach,LightGBM,RO+TL,none,median,accuracy,0.453125,0.7637499999999999,50
+long_beach,LightGBM,RO+TL,none,median,precision,0.6064285714285714,0.8874183006535947,50
+long_beach,LightGBM,RO+TL,none,median,recall_sensitivity,0.6476562499999999,0.9193167305236271,50
+long_beach,LightGBM,RO+TL,none,median,specificity,0.0,0.35681818181818176,50
+long_beach,LightGBM,RO+TL,none,median,f1,0.612280701754386,0.8619727449707981,50
+long_beach,LightGBM,RO+TL,none,median,mcc,-0.3586835984162289,0.12171685570330205,50
+long_beach,LightGBM,RO+TL,none,median,roc_auc,0.17806841432225065,0.5095971233068007,50
+long_beach,LightGBM,RO+TL,none,median,pr_auc_average_precision,0.5960088396810935,0.8821497566928576,50
+long_beach,LightGBM,RO+TL,none,median,brier_score,0.20057907078303283,0.32493740654248127,50
+long_beach,LightGBM,RO+TL,none,median,rmse_probability,0.4478563905438818,0.570028234772971,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,accuracy,0.575,0.825,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,precision,0.6273449920508744,0.8756552006552006,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,recall_sensitivity,0.7454545454545455,0.99296875,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,specificity,0.0,0.3333333333333333,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,f1,0.7213114754098361,0.8993607800650054,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,mcc,-0.26060485958420765,0.35272953829441633,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,roc_auc,0.27424462365591395,0.7102430555555556,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,pr_auc_average_precision,0.600852727082401,0.9251389583174394,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,brier_score,0.14893395379371308,0.30783096020914175,50
+long_beach,Stacking (XGB meta),RO+TL,none,median,rmse_probability,0.3858997292801405,0.5548246600693697,50
+long_beach,ExtraTrees,RO+TL,RFE,median,accuracy,0.455625,0.783125,50
+long_beach,ExtraTrees,RO+TL,RFE,median,precision,0.6046551724137931,0.9557647058823528,50
+long_beach,ExtraTrees,RO+TL,RFE,median,recall_sensitivity,0.523,0.8340909090909091,50
+long_beach,ExtraTrees,RO+TL,RFE,median,specificity,0.08333333333333333,0.7387499999999999,50
+long_beach,ExtraTrees,RO+TL,RFE,median,f1,0.5951083158630328,0.8499999999999999,50
+long_beach,ExtraTrees,RO+TL,RFE,median,mcc,-0.28101069374935317,0.36008172888026885,50
+long_beach,ExtraTrees,RO+TL,RFE,median,roc_auc,0.47131915266106444,0.8858596743295019,50
+long_beach,ExtraTrees,RO+TL,RFE,median,pr_auc_average_precision,0.6919857506476376,0.9712190978799823,50
+long_beach,ExtraTrees,RO+TL,RFE,median,brier_score,0.13353108333333333,0.2969223888888889,50
+long_beach,ExtraTrees,RO+TL,RFE,median,rmse_probability,0.3651134089016037,0.5449020245922295,50
+long_beach,CatBoost,RO+TL,RFE,median,accuracy,0.43624999999999997,0.7387499999999999,50
+long_beach,CatBoost,RO+TL,RFE,median,precision,0.6222619047619048,0.91925,50
+long_beach,CatBoost,RO+TL,RFE,median,recall_sensitivity,0.4817688378033205,0.7903273809523809,50
+long_beach,CatBoost,RO+TL,RFE,median,specificity,0.17416666666666666,0.7836363636363636,50
+long_beach,CatBoost,RO+TL,RFE,median,f1,0.5499582811848144,0.8129330943847072,50
+long_beach,CatBoost,RO+TL,RFE,median,mcc,-0.19366645720204292,0.42204236546263485,50
+long_beach,CatBoost,RO+TL,RFE,median,roc_auc,0.2425974113440439,0.6740462662337663,50
+long_beach,CatBoost,RO+TL,RFE,median,pr_auc_average_precision,0.5864215546113215,0.9241702726158906,50
+long_beach,CatBoost,RO+TL,RFE,median,brier_score,0.20361156084058543,0.31421465429450945,50
+long_beach,CatBoost,RO+TL,RFE,median,rmse_probability,0.4512278293341392,0.5605311283195986,50
+long_beach,LightGBM,RO+TL,RFE,median,accuracy,0.48062499999999997,0.769375,50
+long_beach,LightGBM,RO+TL,RFE,median,precision,0.617548076923077,0.8779677419354839,50
+long_beach,LightGBM,RO+TL,RFE,median,recall_sensitivity,0.5833333333333334,0.878095238095238,50
+long_beach,LightGBM,RO+TL,RFE,median,specificity,0.020454545454545465,0.5935714285714285,50
+long_beach,LightGBM,RO+TL,RFE,median,f1,0.612567385444744,0.8561974789915966,50
+long_beach,LightGBM,RO+TL,RFE,median,mcc,-0.2249892198975351,0.33693565298636124,50
+long_beach,LightGBM,RO+TL,RFE,median,roc_auc,0.228023538961039,0.6886675824175824,50
+long_beach,LightGBM,RO+TL,RFE,median,pr_auc_average_precision,0.578228330727626,0.8675035864859819,50
+long_beach,LightGBM,RO+TL,RFE,median,brier_score,0.1917627242560885,0.3431085406349336,50
+long_beach,LightGBM,RO+TL,RFE,median,rmse_probability,0.4378285295356901,0.5857445955579869,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,accuracy,0.575,0.819375,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,precision,0.5920512820512821,0.8834834834834834,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,recall_sensitivity,0.8112068965517241,0.9931818181818182,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,specificity,0.0,0.2887499999999999,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,f1,0.7146259497369959,0.8985915492957747,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,mcc,-0.1995139814859796,0.35457208682165997,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,roc_auc,0.32371794871794873,0.717,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,pr_auc_average_precision,0.6590830588263622,0.9346686472176224,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,brier_score,0.14602756639912362,0.2914125162244446,50
+long_beach,Stacking (XGB meta),RO+TL,RFE,median,rmse_probability,0.3821134915604973,0.5398135169652383,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,accuracy,0.580625,0.819375,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,precision,0.65859375,0.8874183006535947,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,recall_sensitivity,0.7621212121212121,0.9592133620689655,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,specificity,0.018750000000000006,0.5,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,f1,0.7096491228070175,0.8940298507462686,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,mcc,-0.13313455838228436,0.4533283910113531,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,roc_auc,0.364546875,0.8062213541666666,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,pr_auc_average_precision,0.6624123203620998,0.9538939430912972,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,brier_score,0.1605908888888889,0.2828255,50
+long_beach,ExtraTrees,RO+TL,correlation,KNN,rmse_probability,0.40073086017900067,0.5318131751468326,50
+long_beach,CatBoost,RO+TL,correlation,KNN,accuracy,0.505625,0.769375,50
+long_beach,CatBoost,RO+TL,correlation,KNN,precision,0.5958664021164021,0.865632183908046,50
+long_beach,CatBoost,RO+TL,correlation,KNN,recall_sensitivity,0.5823484848484849,0.877935606060606,50
+long_beach,CatBoost,RO+TL,correlation,KNN,specificity,0.0,0.4444444444444444,50
+long_beach,CatBoost,RO+TL,correlation,KNN,f1,0.6445836044242029,0.8586013986013986,50
+long_beach,CatBoost,RO+TL,correlation,KNN,mcc,-0.23977880538123986,0.29208792945906226,50
+long_beach,CatBoost,RO+TL,correlation,KNN,roc_auc,0.36843049719887955,0.7032580700549451,50
+long_beach,CatBoost,RO+TL,correlation,KNN,pr_auc_average_precision,0.68449201183654,0.9370999477890605,50
+long_beach,CatBoost,RO+TL,correlation,KNN,brier_score,0.15509544399595573,0.2870861422059847,50
+long_beach,CatBoost,RO+TL,correlation,KNN,rmse_probability,0.3937901167258203,0.5357811771167257,50
+long_beach,LightGBM,RO+TL,correlation,KNN,accuracy,0.430625,0.744375,50
+long_beach,LightGBM,RO+TL,correlation,KNN,precision,0.6096423562412343,0.8961433756805808,50
+long_beach,LightGBM,RO+TL,correlation,KNN,recall_sensitivity,0.4689123376623377,0.8111391129032258,50
+long_beach,LightGBM,RO+TL,correlation,KNN,specificity,0.14285714285714285,0.6598484848484848,50
+long_beach,LightGBM,RO+TL,correlation,KNN,f1,0.5408371040723982,0.8229582577132486,50
+long_beach,LightGBM,RO+TL,correlation,KNN,mcc,-0.22643856079829833,0.38519821575815094,50
+long_beach,LightGBM,RO+TL,correlation,KNN,roc_auc,0.2742718894009216,0.71753125,50
+long_beach,LightGBM,RO+TL,correlation,KNN,pr_auc_average_precision,0.6118325433807574,0.9074164317605546,50
+long_beach,LightGBM,RO+TL,correlation,KNN,brier_score,0.2009149900219745,0.3639310344932935,50
+long_beach,LightGBM,RO+TL,correlation,KNN,rmse_probability,0.4481665418644881,0.6032667553573868,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,accuracy,0.53625,0.844375,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,precision,0.6347991071428571,0.9284415584415583,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,recall_sensitivity,0.7699479166666667,1.0,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,specificity,0.0,0.3196969696969696,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,f1,0.6959016393442623,0.9138413242009131,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,mcc,-0.2622057788732216,0.3564505589013626,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,roc_auc,0.28709100705329155,0.669246702059202,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,pr_auc_average_precision,0.6240764146889304,0.9241273559740467,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,brier_score,0.14936270011420213,0.29721628807036615,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,KNN,rmse_probability,0.38639411598840956,0.5451710737956432,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,accuracy,0.53625,0.8,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,precision,0.6718390804597701,0.9115149456521738,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,recall_sensitivity,0.61484375,0.925457974137931,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,specificity,0.1859090909090909,0.6572916666666666,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,f1,0.6745614035087719,0.8770283479960899,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,mcc,-0.11433638453157881,0.44123931623931617,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,roc_auc,0.44013671875,0.7913567263176638,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,pr_auc_average_precision,0.6982237569428665,0.9481689855911795,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,brier_score,0.1583625,0.29989744444444444,50
+long_beach,ExtraTrees,RO+TL,correlation,MICE,rmse_probability,0.3979478536918882,0.5476255245166356,50
+long_beach,CatBoost,RO+TL,correlation,MICE,accuracy,0.5,0.7637499999999999,50
+long_beach,CatBoost,RO+TL,correlation,MICE,precision,0.5677380952380953,0.8917025862068966,50
+long_beach,CatBoost,RO+TL,correlation,MICE,recall_sensitivity,0.6506336405529954,0.878875,50
+long_beach,CatBoost,RO+TL,correlation,MICE,specificity,0.0,0.4,50
+long_beach,CatBoost,RO+TL,correlation,MICE,f1,0.6323025856044724,0.855752009184845,50
+long_beach,CatBoost,RO+TL,correlation,MICE,mcc,-0.3049086122122951,0.23514381615024282,50
+long_beach,CatBoost,RO+TL,correlation,MICE,roc_auc,0.3222277722277722,0.7330078124999999,50
+long_beach,CatBoost,RO+TL,correlation,MICE,pr_auc_average_precision,0.6187989417083481,0.9236775931760259,50
+long_beach,CatBoost,RO+TL,correlation,MICE,brier_score,0.16056236759062315,0.30701702095701594,50
+long_beach,CatBoost,RO+TL,correlation,MICE,rmse_probability,0.4006553782200749,0.5540903305609939,50
+long_beach,LightGBM,RO+TL,correlation,MICE,accuracy,0.455625,0.775,50
+long_beach,LightGBM,RO+TL,correlation,MICE,precision,0.6101908866995074,0.9171087533156499,50
+long_beach,LightGBM,RO+TL,correlation,MICE,recall_sensitivity,0.538565668202765,0.8653846153846153,50
+long_beach,LightGBM,RO+TL,correlation,MICE,specificity,0.11825396825396825,0.6129464285714284,50
+long_beach,LightGBM,RO+TL,correlation,MICE,f1,0.5769230769230769,0.8560889929742388,50
+long_beach,LightGBM,RO+TL,correlation,MICE,mcc,-0.19933973136800268,0.3828871472862787,50
+long_beach,LightGBM,RO+TL,correlation,MICE,roc_auc,0.3477638782785842,0.7233137829912023,50
+long_beach,LightGBM,RO+TL,correlation,MICE,pr_auc_average_precision,0.6043311401709571,0.9390505566748546,50
+long_beach,LightGBM,RO+TL,correlation,MICE,brier_score,0.16469825220935438,0.3396233805880878,50
+long_beach,LightGBM,RO+TL,correlation,MICE,rmse_probability,0.4058163256610489,0.5827555627940552,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,accuracy,0.555625,0.844375,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,precision,0.6045608108108108,0.8784181240063592,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,recall_sensitivity,0.7454545454545455,1.0,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,specificity,0.0,0.2857142857142857,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,f1,0.7142857142857143,0.9138413242009131,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,mcc,-0.2250466518625471,0.3363161665721118,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,roc_auc,0.36432843137254906,0.8403318903318903,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,pr_auc_average_precision,0.6490650977880169,0.9614309216414346,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,brier_score,0.13080559310460727,0.26976741752295014,50
+long_beach,Stacking (XGB meta),RO+TL,correlation,MICE,rmse_probability,0.3616683581689084,0.5189802704668255,50

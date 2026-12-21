@@ -1,0 +1,6 @@
+dataset,n_fold_models,mean_pairwise_top5_jaccard,features_in_every_fold_top5
+framingham,10,0.7100529100529102,"age, cigsPerDay, sysBP"
+cleveland,10,0.5018518518518518,"cp, thal"
+hungarian,10,0.7100529100529099,"cp, exang, oldpeak"
+switzerland,6,0.4206349206349207,cp
+long_beach,8,0.550595238095238,
